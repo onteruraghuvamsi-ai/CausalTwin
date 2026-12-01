@@ -318,3 +318,33 @@ The implementation uses open-source third-party libraries listed in `requirement
 ## 14. Project status
 
 Hackathon research prototype — December 2026. Local Docker and password-protected Render deployment are operational at the tested endpoint level. Published scientific figures are from the recorded synthetic experiments. See the linked artifacts for detailed evidence and limitations.
+
+## 15. Application Screenshots
+
+### Platform Overview
+![Overview](docs/screenshots/01-overview.png)
+
+### Interactive Causal Network
+![Causal Network](docs/screenshots/02-causal-network.png)
+
+### What-if Intervention Simulator
+![What-if Simulator](docs/screenshots/03-what-if-simulator.png)
+
+### AI Intervention Optimizer
+![AI Optimizer](docs/screenshots/04-ai-optimizer.png)
+
+### Explainable AI
+![Explainable AI](docs/screenshots/05-explainable-ai.png)
+
+### Event Monitoring and Graph Evolution
+![Event Monitor](docs/screenshots/06-event-monitor.png)
+
+### Adaptive Intelligence
+![Adaptive Intelligence](docs/screenshots/07-adaptive-intelligence.png)
+
+### Model Management and Validation
+![Model Management](docs/screenshots/08-model-management.png)
+
+### Scientific Analytics
+![Scientific Analytics](docs/screenshots/09-scientific-analytics.png)
+
