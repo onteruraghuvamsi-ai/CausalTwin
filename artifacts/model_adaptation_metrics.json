@@ -1,0 +1,63 @@
+{
+    "original_model": "structural_model_v0",
+    "original_test_brier": 0.04857115939875918,
+    "adapted_mechanism": "service_failure",
+    "candidate_features": [
+        "network_latency_lag_2",
+        "response_time_lag_1",
+        "timeout_rate_lag_1",
+        "db_utilization_lag_1"
+    ],
+    "candidate_training_records": 5500,
+    "adaptation_seeds": [
+        9201,
+        9202,
+        9203
+    ],
+    "validation_seeds": [
+        9301,
+        9302,
+        9303,
+        9304
+    ],
+    "audit_seeds": [
+        9401,
+        9402,
+        9403,
+        9404
+    ],
+    "validation_gate": {
+        "passed": true,
+        "checks": {
+            "all_streams_evaluable": true,
+            "no_stable_false_alarms": true,
+            "minimum_improvement_met": true,
+            "case_degradation_limit_met": true
+        },
+        "evaluated_streams": 4,
+        "original_mean_brier": 0.040345046050752155,
+        "candidate_mean_brier": 0.022141228034876257,
+        "relative_improvement_pct": 45.12033024569202,
+        "maximum_case_degradation": -0.0100706548794426
+    },
+    "audit_gate": {
+        "passed": true,
+        "checks": {
+            "all_streams_evaluable": true,
+            "no_stable_false_alarms": true,
+            "minimum_improvement_met": true,
+            "case_degradation_limit_met": true
+        },
+        "evaluated_streams": 4,
+        "original_mean_brier": 0.03538280778055607,
+        "candidate_mean_brier": 0.017402113650111455,
+        "relative_improvement_pct": 50.81760114109869,
+        "maximum_case_degradation": -0.015350612058482302
+    },
+    "candidate_approved_for_shadow_testing": true,
+    "original_model_preserved": true,
+    "original_model_sha256": "1c9fa494466542ab295a776264090e243f29716615d44722361044934144ab58",
+    "active_model_replaced": false,
+    "intervention_validated": false,
+    "data_mode": "controlled_synthetic_mechanism_drift"
+}

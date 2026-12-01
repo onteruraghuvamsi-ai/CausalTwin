@@ -1,0 +1,12 @@
+version,source,target,lag,change_type,old_strength,new_strength,confirmation_windows
+2,cpu_usage,response_time,2,added,,0.05153247962560585,2
+2,db_capacity,response_time,2,removed,-0.07729285139299416,,2
+2,network_latency,service_failure,2,removed,-0.06436724151268736,,2
+2,network_latency,timeout_rate,1,added,,0.06929887323108821,2
+2,response_time,cpu_usage,2,added,,0.053630957681108433,2
+2,response_time,response_time,2,added,,0.09258001828282193,2
+2,timeout_rate,response_time,1,removed,0.047412392775155465,,2
+3,request_rate,timeout_rate,2,added,,0.06812148871860445,2
+3,response_time,cpu_usage,1,added,,0.06349107334577285,2
+3,timeout_rate,response_time,2,removed,0.044978390403996905,,2
+4,timeout_rate,cpu_usage,1,added,,-0.08230045818897404,2

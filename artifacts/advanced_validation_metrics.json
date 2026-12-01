@@ -1,0 +1,21 @@
+{
+    "incident_types": 6,
+    "independent_seeds": 3,
+    "incident_test_cases": 18,
+    "scenario_simulations": 108,
+    "intervention_evaluations": 90,
+    "mean_risk_error_pp": 2.619907422097404,
+    "mean_intervention_effect_error_pp": 2.784870297446931,
+    "maximum_intervention_effect_error_pp": 35.7760002738581,
+    "supported_intervention_count": 45,
+    "training_support_rate_pct": 50.0,
+    "supported_effect_error_pp": 3.17423352200467,
+    "best_action_match_rate_pct": 83.33333333333334,
+    "near_optimal_action_rate_pct": 100.0,
+    "mean_action_regret_pp": 0.0,
+    "supported_ranking_cases": 16,
+    "supported_mean_regret_pp": 0.0,
+    "alert_suppression_invariance": true,
+    "model_retrained": false,
+    "validation_mode": "Independent synthetic incident seeds"
+}

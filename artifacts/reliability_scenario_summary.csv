@@ -1,0 +1,7 @@
+scenario,evaluated_actions,original_accepted,guarded_accepted,original_false_safe,guarded_false_safe,safe_actions_blocked
+cpu_shortage,12,4,4,0,0,0
+database_bottleneck,12,4,4,0,0,0
+network_congestion,12,1,1,0,0,0
+traffic_cpu_shortage,12,3,3,0,0,0
+traffic_database_bottleneck,12,3,0,2,0,1
+traffic_surge,12,6,6,0,0,0

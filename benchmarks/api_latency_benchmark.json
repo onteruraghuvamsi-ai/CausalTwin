@@ -1,0 +1,487 @@
+{
+  "project": "CausalTwin",
+  "generated_at": "2026-12-01T14:02:37.632443+00:00",
+  "base_url": "http://127.0.0.1:8000",
+  "measurement": "Sequential local HTTP request through receipt of complete response body; JSON decoding and checks excluded from successful latency.",
+  "first_sample_note": "First measured call per endpoint in this run, not guaranteed cold start. Health and model status were checked first.",
+  "repeats_after_first": 10,
+  "timeout_seconds": 180,
+  "model_simulation_v0_confirmed": true,
+  "stages": [
+    {
+      "stage": "health",
+      "endpoint": "/api/health",
+      "request": null,
+      "status": "completed",
+      "first_ms": 3.715,
+      "successful_repeats": 10,
+      "median_ms": 5.07,
+      "p95_ms": 12.593,
+      "min_ms": 3.107,
+      "max_ms": 15.809,
+      "samples": [
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 3.715,
+          "response_bytes": 135,
+          "sample": 1
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 3.896,
+          "response_bytes": 135,
+          "sample": 2
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 5.393,
+          "response_bytes": 135,
+          "sample": 3
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 3.107,
+          "response_bytes": 135,
+          "sample": 4
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 3.469,
+          "response_bytes": 135,
+          "sample": 5
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 4.719,
+          "response_bytes": 135,
+          "sample": 6
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 15.809,
+          "response_bytes": 135,
+          "sample": 7
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 8.662,
+          "response_bytes": 135,
+          "sample": 8
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 6.415,
+          "response_bytes": 135,
+          "sample": 9
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 4.747,
+          "response_bytes": 135,
+          "sample": 10
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 7.521,
+          "response_bytes": 135,
+          "sample": 11
+        }
+      ]
+    },
+    {
+      "stage": "what_if",
+      "endpoint": "/api/simulate",
+      "request": {
+        "target_risk": 40,
+        "safety_margin": 10,
+        "actions": [
+          {
+            "variable": "request_rate",
+            "percent": -25
+          }
+        ]
+      },
+      "status": "completed",
+      "first_ms": 1452.234,
+      "successful_repeats": 10,
+      "median_ms": 880.19,
+      "p95_ms": 1392.638,
+      "min_ms": 774.184,
+      "max_ms": 1506.942,
+      "samples": [
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1452.234,
+          "response_bytes": 37065,
+          "sample": 1
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1506.942,
+          "response_bytes": 37065,
+          "sample": 2
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1252.933,
+          "response_bytes": 37065,
+          "sample": 3
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 799.563,
+          "response_bytes": 37065,
+          "sample": 4
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 774.184,
+          "response_bytes": 37065,
+          "sample": 5
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 902.504,
+          "response_bytes": 37065,
+          "sample": 6
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 911.223,
+          "response_bytes": 37065,
+          "sample": 7
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 798.923,
+          "response_bytes": 37065,
+          "sample": 8
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 977.07,
+          "response_bytes": 37065,
+          "sample": 9
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 857.876,
+          "response_bytes": 37065,
+          "sample": 10
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 782.636,
+          "response_bytes": 37065,
+          "sample": 11
+        }
+      ]
+    },
+    {
+      "stage": "optimizer",
+      "endpoint": "/api/optimize",
+      "request": {
+        "target_risk": 40,
+        "safety_margin": 10
+      },
+      "status": "completed",
+      "first_ms": 943.771,
+      "successful_repeats": 10,
+      "median_ms": 912.98,
+      "p95_ms": 1066.003,
+      "min_ms": 882.844,
+      "max_ms": 1097.307,
+      "samples": [
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 943.771,
+          "response_bytes": 45115,
+          "sample": 1
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 898.129,
+          "response_bytes": 45113,
+          "sample": 2
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 980.069,
+          "response_bytes": 45115,
+          "sample": 3
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 891.819,
+          "response_bytes": 45115,
+          "sample": 4
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 882.844,
+          "response_bytes": 45112,
+          "sample": 5
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1097.307,
+          "response_bytes": 45115,
+          "sample": 6
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 901.212,
+          "response_bytes": 45115,
+          "sample": 7
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1027.743,
+          "response_bytes": 45115,
+          "sample": 8
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 909.317,
+          "response_bytes": 45114,
+          "sample": 9
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 916.643,
+          "response_bytes": 45115,
+          "sample": 10
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 946.931,
+          "response_bytes": 45115,
+          "sample": 11
+        }
+      ]
+    },
+    {
+      "stage": "reliability_guard",
+      "endpoint": "/api/validation/guard",
+      "request": {
+        "scenario": "traffic_database_bottleneck",
+        "variable": "request_rate",
+        "percent": -30,
+        "target_risk": 40
+      },
+      "status": "completed",
+      "first_ms": 892.222,
+      "successful_repeats": 10,
+      "median_ms": 1829.043,
+      "p95_ms": 2796.011,
+      "min_ms": 783.545,
+      "max_ms": 2849.228,
+      "samples": [
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 892.222,
+          "response_bytes": 1039,
+          "sample": 1
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 856.117,
+          "response_bytes": 1039,
+          "sample": 2
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 783.545,
+          "response_bytes": 1039,
+          "sample": 3
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 886.574,
+          "response_bytes": 1039,
+          "sample": 4
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1319.495,
+          "response_bytes": 1039,
+          "sample": 5
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2730.969,
+          "response_bytes": 1039,
+          "sample": 6
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2615.294,
+          "response_bytes": 1039,
+          "sample": 7
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2613.565,
+          "response_bytes": 1039,
+          "sample": 8
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2849.228,
+          "response_bytes": 1039,
+          "sample": 9
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2338.591,
+          "response_bytes": 1039,
+          "sample": 10
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 884.916,
+          "response_bytes": 1039,
+          "sample": 11
+        }
+      ]
+    },
+    {
+      "stage": "model_simulation",
+      "endpoint": "/api/models/simulate",
+      "request": {
+        "scenario": "traffic_database_bottleneck",
+        "intervention": "traffic_minus_30"
+      },
+      "status": "completed",
+      "first_ms": 818.657,
+      "successful_repeats": 10,
+      "median_ms": 2762.784,
+      "p95_ms": 3020.355,
+      "min_ms": 955.308,
+      "max_ms": 3032.353,
+      "samples": [
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 818.657,
+          "response_bytes": 776,
+          "sample": 1
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1138.016,
+          "response_bytes": 776,
+          "sample": 2
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 955.308,
+          "response_bytes": 776,
+          "sample": 3
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 1931.696,
+          "response_bytes": 776,
+          "sample": 4
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 3005.69,
+          "response_bytes": 776,
+          "sample": 5
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 3032.353,
+          "response_bytes": 776,
+          "sample": 6
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2672.437,
+          "response_bytes": 776,
+          "sample": 7
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2920.192,
+          "response_bytes": 776,
+          "sample": 8
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2888.622,
+          "response_bytes": 776,
+          "sample": 9
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2717.705,
+          "response_bytes": 776,
+          "sample": 10
+        },
+        {
+          "ok": true,
+          "http_status": 200,
+          "latency_ms": 2807.863,
+          "response_bytes": 776,
+          "sample": 11
+        }
+      ]
+    }
+  ]
+}

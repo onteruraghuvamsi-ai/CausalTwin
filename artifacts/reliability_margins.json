@@ -1,0 +1,147 @@
+{
+    "traffic_surge": {
+        "traffic_minus_15": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 0.701788479841678,
+            "margin_pp": 10.0
+        },
+        "traffic_minus_30": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 0.10838958993497361,
+            "margin_pp": 10.0
+        },
+        "cpu_plus_20": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        },
+        "database_plus_10": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        }
+    },
+    "cpu_shortage": {
+        "traffic_minus_15": {
+            "status": "available",
+            "calibration_seeds": 2,
+            "maximum_observed_shortfall_pp": 0.1542057663481189,
+            "margin_pp": 10.0
+        },
+        "traffic_minus_30": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        },
+        "cpu_plus_20": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 0.2071736641591615,
+            "margin_pp": 10.0
+        },
+        "database_plus_10": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        }
+    },
+    "database_bottleneck": {
+        "traffic_minus_15": {
+            "status": "available",
+            "calibration_seeds": 2,
+            "maximum_observed_shortfall_pp": 0.08565688757692524,
+            "margin_pp": 10.0
+        },
+        "traffic_minus_30": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        },
+        "cpu_plus_20": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        },
+        "database_plus_10": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 0.09176219420856935,
+            "margin_pp": 10.0
+        }
+    },
+    "network_congestion": {
+        "traffic_minus_15": {
+            "status": "available",
+            "calibration_seeds": 2,
+            "maximum_observed_shortfall_pp": 0.8637315064011446,
+            "margin_pp": 10.0
+        },
+        "traffic_minus_30": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        },
+        "cpu_plus_20": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        },
+        "database_plus_10": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        }
+    },
+    "traffic_cpu_shortage": {
+        "traffic_minus_15": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 6.633398720188104,
+            "margin_pp": 10.0
+        },
+        "traffic_minus_30": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 2.4868189011705795,
+            "margin_pp": 10.0
+        },
+        "cpu_plus_20": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 0.0,
+            "margin_pp": 10.0
+        },
+        "database_plus_10": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        }
+    },
+    "traffic_database_bottleneck": {
+        "traffic_minus_15": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 12.887789303810507,
+            "margin_pp": 14.887789303810507
+        },
+        "traffic_minus_30": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 32.480733340756345,
+            "margin_pp": 34.480733340756345
+        },
+        "cpu_plus_20": {
+            "status": "insufficient_evidence",
+            "calibration_seeds": 0,
+            "margin_pp": null
+        },
+        "database_plus_10": {
+            "status": "available",
+            "calibration_seeds": 3,
+            "maximum_observed_shortfall_pp": 0.14237550073649174,
+            "margin_pp": 10.0
+        }
+    }
+}

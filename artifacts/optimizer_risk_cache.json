@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "context_fingerprint": "fa22b56c6e3daca997638ce25a2dd7b48b7e8cc40eff9888a3b58f929faa275e",
+  "statistics": {
+    "[]": {
+      "mean_risk_pct": 78.13378383998442,
+      "risk_p05_pct": 75.21088951489739,
+      "risk_p90_pct": 80.26756478908423,
+      "risk_p95_pct": 80.55325900864955
+    },
+    "[{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 78.08348947795832,
+      "risk_p05_pct": 75.16114940995315,
+      "risk_p90_pct": 80.2038193464898,
+      "risk_p95_pct": 80.53002365664433
+    },
+    "[{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 78.03270412260929,
+      "risk_p05_pct": 75.11512215154711,
+      "risk_p90_pct": 80.17033044433218,
+      "risk_p95_pct": 80.4741927837932
+    },
+    "[{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 78.00666008008878,
+      "risk_p05_pct": 75.10312381087525,
+      "risk_p90_pct": 80.15930241996466,
+      "risk_p95_pct": 80.44866909730156
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"}]": {
+      "mean_risk_pct": 67.73872850887287,
+      "risk_p05_pct": 64.2847522577222,
+      "risk_p90_pct": 70.31323295259436,
+      "risk_p95_pct": 70.72610500423326
+    },
+    "[{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 77.99811802092111,
+      "risk_p05_pct": 75.09995997742843,
+      "risk_p90_pct": 80.15389935225288,
+      "risk_p95_pct": 80.44156730211593
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 67.57479329470283,
+      "risk_p05_pct": 64.14289474189341,
+      "risk_p90_pct": 70.17348702156674,
+      "risk_p95_pct": 70.55584747459272
+    },
+    "[{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 77.99628975088486,
+      "risk_p05_pct": 75.09913381908282,
+      "risk_p90_pct": 80.15190615890678,
+      "risk_p95_pct": 80.44038070399266
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 67.48311191915397,
+      "risk_p05_pct": 64.01680652991837,
+      "risk_p90_pct": 70.12000415151752,
+      "risk_p95_pct": 70.48314038889849
+    },
+    "[{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 77.99128719544746,
+      "risk_p05_pct": 75.09398943534602,
+      "risk_p90_pct": 80.15190615890678,
+      "risk_p95_pct": 80.44038070399266
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"}]": {
+      "mean_risk_pct": 54.9640545459478,
+      "risk_p05_pct": 51.384420046960486,
+      "risk_p90_pct": 57.729869834090195,
+      "risk_p95_pct": 58.23488184466774
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 67.43223615006025,
+      "risk_p05_pct": 63.961224854502746,
+      "risk_p90_pct": 70.07740055985899,
+      "risk_p95_pct": 70.4258887452784
+    },
+    "[{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 77.9419338547365,
+      "risk_p05_pct": 75.00311694221783,
+      "risk_p90_pct": 80.12767408334948,
+      "risk_p95_pct": 80.42334272576963
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 67.42169004693251,
+      "risk_p05_pct": 63.95652454788858,
+      "risk_p90_pct": 70.02915066536082,
+      "risk_p95_pct": 70.4258887452784
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 54.72673950449515,
+      "risk_p05_pct": 51.08264776422688,
+      "risk_p90_pct": 57.51885348323231,
+      "risk_p95_pct": 58.040421464817015
+    },
+    "[{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 77.64020720819371,
+      "risk_p05_pct": 74.66477275746671,
+      "risk_p90_pct": 79.88290725202364,
+      "risk_p95_pct": 80.23804822175822
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 67.398081474835,
+      "risk_p05_pct": 63.955490875593775,
+      "risk_p90_pct": 70.0111902024697,
+      "risk_p95_pct": 70.33375147984715
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 54.65221364327877,
+      "risk_p05_pct": 50.99017522354885,
+      "risk_p90_pct": 57.475737196633574,
+      "risk_p95_pct": 57.930270631616125
+    },
+    "[{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 77.13129695787515,
+      "risk_p05_pct": 74.15044148954003,
+      "risk_p90_pct": 79.3347640183486,
+      "risk_p95_pct": 79.77569358289442
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"}]": {
+      "mean_risk_pct": 42.16672343217763,
+      "risk_p05_pct": 38.67485655274793,
+      "risk_p90_pct": 44.78803321553014,
+      "risk_p95_pct": 45.50680509293225
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 67.27417779705237,
+      "risk_p05_pct": 63.820489535981835,
+      "risk_p90_pct": 69.89115263070275,
+      "risk_p95_pct": 70.17091235514242
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 54.604032350417704,
+      "risk_p05_pct": 50.92894415294366,
+      "risk_p90_pct": 57.43987602423701,
+      "risk_p95_pct": 57.896651056369116
+    },
+    "[{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 76.16557823322796,
+      "risk_p05_pct": 73.1215500938282,
+      "risk_p90_pct": 78.40211257908193,
+      "risk_p95_pct": 78.92832247490868
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 66.98978978293049,
+      "risk_p05_pct": 63.643339830405274,
+      "risk_p90_pct": 69.56009749540952,
+      "risk_p95_pct": 69.89256729713377
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 54.56958578868849,
+      "risk_p05_pct": 50.92281169309707,
+      "risk_p90_pct": 57.31668777473745,
+      "risk_p95_pct": 57.87656825512962
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 41.89129115404437,
+      "risk_p05_pct": 38.45741343538261,
+      "risk_p90_pct": 44.4578608094161,
+      "risk_p95_pct": 45.25022038421819
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 66.12465483806125,
+      "risk_p05_pct": 62.80793502237144,
+      "risk_p90_pct": 68.59305911222444,
+      "risk_p95_pct": 69.20361925087704
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 54.33424183168298,
+      "risk_p05_pct": 50.890714202733704,
+      "risk_p90_pct": 57.13046007894025,
+      "risk_p95_pct": 57.56130437273246
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 41.81697838855403,
+      "risk_p05_pct": 38.353784304689,
+      "risk_p90_pct": 44.29978847604751,
+      "risk_p95_pct": 45.13232589822559
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"}]": {
+      "mean_risk_pct": 32.70140259421781,
+      "risk_p05_pct": 29.782904220389963,
+      "risk_p90_pct": 34.86756031573671,
+      "risk_p95_pct": 35.522371946638636
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 65.09985120168736,
+      "risk_p05_pct": 61.843168635096816,
+      "risk_p90_pct": 67.62594559974627,
+      "risk_p95_pct": 67.9362579185707
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 53.92686520976061,
+      "risk_p05_pct": 50.56042892188248,
+      "risk_p90_pct": 56.69737280413149,
+      "risk_p95_pct": 57.165438973951225
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 41.74559781664351,
+      "risk_p05_pct": 38.251115014848864,
+      "risk_p90_pct": 44.20729990220522,
+      "risk_p95_pct": 45.081365264600855
+    },
+    "[{\"percent\":-5,\"variable\":\"request_rate\"},{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 63.00729024701049,
+      "risk_p05_pct": 59.576976222254956,
+      "risk_p90_pct": 65.63214671450321,
+      "risk_p95_pct": 66.0326576546486
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 53.05069141644226,
+      "risk_p05_pct": 49.438273337690234,
+      "risk_p90_pct": 55.70901879277205,
+      "risk_p95_pct": 56.22876590607903
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 41.47893256068991,
+      "risk_p05_pct": 37.969309922260315,
+      "risk_p90_pct": 43.97639206518348,
+      "risk_p95_pct": 44.67670209559141
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 32.43683959213638,
+      "risk_p05_pct": 29.51719571104983,
+      "risk_p90_pct": 34.572958978167954,
+      "risk_p95_pct": 35.20700331224473
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 51.269602312435545,
+      "risk_p05_pct": 47.83718582100003,
+      "risk_p90_pct": 54.1696785211571,
+      "risk_p95_pct": 54.53181578089297
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 40.840186769362155,
+      "risk_p05_pct": 37.3386602531284,
+      "risk_p90_pct": 43.353841200349144,
+      "risk_p95_pct": 44.14439427307195
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 32.27002379351579,
+      "risk_p05_pct": 29.438331758853177,
+      "risk_p90_pct": 34.40957083404894,
+      "risk_p95_pct": 35.06724398048814
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"}]": {
+      "mean_risk_pct": 27.23893427971501,
+      "risk_p05_pct": 24.937256394645363,
+      "risk_p90_pct": 28.909860694837366,
+      "risk_p95_pct": 29.556900474715707
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 49.330081492870235,
+      "risk_p05_pct": 45.811000411904665,
+      "risk_p90_pct": 52.12711729304022,
+      "risk_p95_pct": 52.636749165331615
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 39.80735814654098,
+      "risk_p05_pct": 36.39872937144876,
+      "risk_p90_pct": 42.484790108106885,
+      "risk_p95_pct": 43.090139552079506
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 31.942400218074884,
+      "risk_p05_pct": 29.111182809112048,
+      "risk_p90_pct": 34.034939975980016,
+      "risk_p95_pct": 34.8029194512951
+    },
+    "[{\"percent\":-10,\"variable\":\"request_rate\"},{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 45.71671958118529,
+      "risk_p05_pct": 42.182538141508246,
+      "risk_p90_pct": 48.27580068445504,
+      "risk_p95_pct": 49.06867536814352
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 37.8509787742683,
+      "risk_p05_pct": 34.44672833187903,
+      "risk_p90_pct": 40.611391679692495,
+      "risk_p95_pct": 41.34698004722318
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 31.08342066976551,
+      "risk_p05_pct": 28.267290853682145,
+      "risk_p90_pct": 33.082729671946524,
+      "risk_p95_pct": 33.778979707365046
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 26.81485889092136,
+      "risk_p05_pct": 24.615109768944844,
+      "risk_p90_pct": 28.489461548160783,
+      "risk_p95_pct": 28.92352061170865
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 35.32316104164944,
+      "risk_p05_pct": 31.928352863557887,
+      "risk_p90_pct": 38.01517317409646,
+      "risk_p95_pct": 38.64507266721986
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 29.55622374047085,
+      "risk_p05_pct": 26.824004863565346,
+      "risk_p90_pct": 31.651391596030873,
+      "risk_p95_pct": 32.31651879432252
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 26.144331097695996,
+      "risk_p05_pct": 23.90824243371873,
+      "risk_p90_pct": 27.798047763989413,
+      "risk_p95_pct": 28.253078689194417
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"}]": {
+      "mean_risk_pct": 24.45595127900461,
+      "risk_p05_pct": 22.832756605555094,
+      "risk_p90_pct": 25.967612661359926,
+      "risk_p95_pct": 26.26163084300599
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 31.504945785786017,
+      "risk_p05_pct": 28.455550182117104,
+      "risk_p90_pct": 34.21203339213912,
+      "risk_p95_pct": 34.85236378338273
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 27.457976219491762,
+      "risk_p05_pct": 24.661829845649223,
+      "risk_p90_pct": 29.68535150923769,
+      "risk_p95_pct": 30.16332217614537
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 24.716596037847562,
+      "risk_p05_pct": 22.66496040508301,
+      "risk_p90_pct": 26.42154102742051,
+      "risk_p95_pct": 26.7795293464153
+    },
+    "[{\"percent\":-15,\"variable\":\"request_rate\"},{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 27.658534199038463,
+      "risk_p05_pct": 24.322609161536352,
+      "risk_p90_pct": 30.085813859938956,
+      "risk_p95_pct": 30.601690727654425
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 24.132749585066264,
+      "risk_p05_pct": 21.629352145078688,
+      "risk_p90_pct": 26.029013034322173,
+      "risk_p95_pct": 26.793217726328596
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 23.348969288749565,
+      "risk_p05_pct": 21.279994784670247,
+      "risk_p90_pct": 25.213956262529052,
+      "risk_p95_pct": 25.661095325034054
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 23.3855881274987,
+      "risk_p05_pct": 21.67366419708139,
+      "risk_p90_pct": 24.821348683274437,
+      "risk_p95_pct": 25.3075234337354
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 20.364437931344487,
+      "risk_p05_pct": 17.975325627280537,
+      "risk_p90_pct": 22.056944215255115,
+      "risk_p95_pct": 22.989267073830455
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 20.70479853234672,
+      "risk_p05_pct": 18.47854912235987,
+      "risk_p90_pct": 22.415321587692226,
+      "risk_p95_pct": 23.043051253202215
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 21.68400014303764,
+      "risk_p05_pct": 19.77611676414555,
+      "risk_p90_pct": 23.034836723617158,
+      "risk_p95_pct": 23.749962589847325
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"}]": {
+      "mean_risk_pct": 22.016077294442265,
+      "risk_p05_pct": 20.12086352258966,
+      "risk_p90_pct": 23.358089433842196,
+      "risk_p95_pct": 23.927430718075723
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 17.611369037246245,
+      "risk_p05_pct": 15.221228012839871,
+      "risk_p90_pct": 19.178391330279805,
+      "risk_p95_pct": 20.03571998882187
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 16.964530236921327,
+      "risk_p05_pct": 15.122151567900508,
+      "risk_p90_pct": 18.671377034880972,
+      "risk_p95_pct": 18.906216452933894
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 19.3035775494889,
+      "risk_p05_pct": 17.435226684576467,
+      "risk_p90_pct": 20.793270240230374,
+      "risk_p95_pct": 21.502929707829836
+    },
+    "[{\"percent\":-20,\"variable\":\"request_rate\"},{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 15.818796586943257,
+      "risk_p05_pct": 13.56401102665623,
+      "risk_p90_pct": 17.245336228931357,
+      "risk_p95_pct": 17.80417429537589
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 13.31968196987915,
+      "risk_p05_pct": 11.7105390891543,
+      "risk_p90_pct": 14.72141332030114,
+      "risk_p95_pct": 15.24489822381901
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 15.699884429376198,
+      "risk_p05_pct": 14.0628729939512,
+      "risk_p90_pct": 17.28514221638378,
+      "risk_p95_pct": 17.42470352585025
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":5,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 20.137192850186494,
+      "risk_p05_pct": 18.15636011707575,
+      "risk_p90_pct": 21.462401180139395,
+      "risk_p95_pct": 22.134903063540733
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 12.087753545225738,
+      "risk_p05_pct": 10.710042724943213,
+      "risk_p90_pct": 13.31852849015709,
+      "risk_p95_pct": 13.70375131796881
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 12.01972094091855,
+      "risk_p05_pct": 10.598018160415757,
+      "risk_p90_pct": 13.252117891569997,
+      "risk_p95_pct": 13.62551428372933
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":10,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 16.15832945147212,
+      "risk_p05_pct": 14.4247336126989,
+      "risk_p90_pct": 17.4917925903617,
+      "risk_p95_pct": 17.855851485332504
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 10.251089630518887,
+      "risk_p05_pct": 9.022346445631719,
+      "risk_p90_pct": 11.27157598758402,
+      "risk_p95_pct": 11.688865544786104
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 10.292380678061296,
+      "risk_p05_pct": 9.172322670310988,
+      "risk_p90_pct": 11.335918632363791,
+      "risk_p95_pct": 11.651372197089483
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":15,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 12.246817029432737,
+      "risk_p05_pct": 10.724047614019872,
+      "risk_p90_pct": 13.363708718640007,
+      "risk_p95_pct": 13.73536338196156
+    },
+    "[{\"percent\":-25,\"variable\":\"request_rate\"},{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 8.450766832056193,
+      "risk_p05_pct": 7.389193600599023,
+      "risk_p90_pct": 9.238879665585538,
+      "risk_p95_pct": 9.493856078810412
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 8.727801500958225,
+      "risk_p05_pct": 7.667210744487421,
+      "risk_p90_pct": 9.512784852344634,
+      "risk_p95_pct": 9.94511889513252
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":20,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 9.744550962606834,
+      "risk_p05_pct": 8.779349776227226,
+      "risk_p90_pct": 10.631139828525875,
+      "risk_p95_pct": 10.870175975995533
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 7.0127838964195455,
+      "risk_p05_pct": 6.160385018333445,
+      "risk_p90_pct": 7.641149204402248,
+      "risk_p95_pct": 7.963134193864086
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":25,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 8.301292602306992,
+      "risk_p05_pct": 7.391242695595004,
+      "risk_p90_pct": 9.071177016925052,
+      "risk_p95_pct": 9.347507880241583
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 6.019894613156994,
+      "risk_p05_pct": 5.341807998144607,
+      "risk_p90_pct": 6.579012391775079,
+      "risk_p95_pct": 6.72504326249187
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":30,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 6.532937232471943,
+      "risk_p05_pct": 5.773561698087,
+      "risk_p90_pct": 7.107846747820475,
+      "risk_p95_pct": 7.263488277233128
+    },
+    "[{\"percent\":-30,\"variable\":\"request_rate\"},{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 4.938616151913759,
+      "risk_p05_pct": 4.388125040855333,
+      "risk_p90_pct": 5.422346255055883,
+      "risk_p95_pct": 5.639214120065252
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":35,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 5.522347324011809,
+      "risk_p05_pct": 4.897992087086774,
+      "risk_p90_pct": 6.026969553397523,
+      "risk_p95_pct": 6.152324610743214
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":40,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 4.494442218936177,
+      "risk_p05_pct": 3.9798152908124957,
+      "risk_p90_pct": 4.885421806968778,
+      "risk_p95_pct": 5.030165596196737
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":45,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 3.668457845392982,
+      "risk_p05_pct": 3.336375515317803,
+      "risk_p90_pct": 3.9556501164703923,
+      "risk_p95_pct": 4.0778194869615705
+    },
+    "[{\"percent\":-35,\"variable\":\"request_rate\"},{\"percent\":50,\"variable\":\"cpu_capacity\"}]": {
+      "mean_risk_pct": 3.102728470104858,
+      "risk_p05_pct": 2.832084427723469,
+      "risk_p90_pct": 3.3445322342203796,
+      "risk_p95_pct": 3.4351251865131287
+    }
+  }
+}

@@ -1,0 +1,47 @@
+services:
+
+  backend:
+    image: causaltwin-backend:v1
+    container_name: causaltwin-backend
+
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8001:8000"
+
+    environment:
+      PYTHONUNBUFFERED: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+
+    networks:
+      - causaltwin-network
+
+  frontend:
+    image: causaltwin-frontend:v1
+    container_name: causaltwin-frontend
+
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8081:80"
+
+    depends_on:
+      backend:
+        condition: service_healthy
+
+    networks:
+      - causaltwin-network
+
+networks:
+  causaltwin-network:
+    driver: bridge

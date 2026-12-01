@@ -1,0 +1,5 @@
+seed,stable_false_alarm,stable_alert_count,pre_drift_false_alarm,mechanism_drift_detected,detection_observation,detection_delay_minutes,oracle_mean_probability_change_pp,model_review_required
+8101,False,0,False,True,3999,499,6.086193755714824,True
+8102,False,0,False,True,4249,749,7.175473806794602,True
+8103,False,0,False,True,3999,499,6.74462683729309,True
+8104,False,0,False,True,3999,499,6.537160438486767,True

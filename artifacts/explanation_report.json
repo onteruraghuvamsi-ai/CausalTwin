@@ -1,0 +1,425 @@
+{
+    "status": "recommendation_explained",
+    "recommendation": "Traffic -25%",
+    "actions": [
+        {
+            "variable": "request_rate",
+            "percent": -25
+        }
+    ],
+    "intervention_cost": 15.0,
+    "explanation": "The optimizer recommends Traffic -25%. The learned digital twin estimates a reduction in average failure probability from 78.13% to 27.24%, equivalent to 50.89 percentage points. The conservative risk estimate is 38.91%, against a requested target of 40.00%. The selected action is the lowest-cost feasible candidate encountered in the configured cost-ordered search.",
+    "causal_paths": [
+        {
+            "action": {
+                "variable": "request_rate",
+                "percent": -25
+            },
+            "path_count": 10,
+            "paths": [
+                {
+                    "nodes": [
+                        "request_rate",
+                        "response_time",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> Response time -> Service failure",
+                    "total_lag_minutes": 2,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "response_time",
+                            "lag": 1,
+                            "conditional_strength": 0.17790999948866856,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "response_time",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.14220404924565752,
+                            "stability": 1.0
+                        }
+                    ]
+                },
+                {
+                    "nodes": [
+                        "request_rate",
+                        "cpu_usage",
+                        "response_time",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> CPU utilization -> Response time -> Service failure",
+                    "total_lag_minutes": 3,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "cpu_usage",
+                            "lag": 1,
+                            "conditional_strength": 0.8906285207826772,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "cpu_usage",
+                            "target": "response_time",
+                            "lag": 1,
+                            "conditional_strength": 0.13365518898466253,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "response_time",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.14220404924565752,
+                            "stability": 1.0
+                        }
+                    ]
+                },
+                {
+                    "nodes": [
+                        "request_rate",
+                        "db_utilization",
+                        "response_time",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> Database utilization -> Response time -> Service failure",
+                    "total_lag_minutes": 3,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "db_utilization",
+                            "lag": 1,
+                            "conditional_strength": 0.8835993819085356,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "db_utilization",
+                            "target": "response_time",
+                            "lag": 1,
+                            "conditional_strength": 0.13275355626692129,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "response_time",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.14220404924565752,
+                            "stability": 1.0
+                        }
+                    ]
+                },
+                {
+                    "nodes": [
+                        "request_rate",
+                        "memory_usage",
+                        "response_time",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> Memory utilization -> Response time -> Service failure",
+                    "total_lag_minutes": 3,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "memory_usage",
+                            "lag": 1,
+                            "conditional_strength": 0.7720037092213013,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "memory_usage",
+                            "target": "response_time",
+                            "lag": 1,
+                            "conditional_strength": 0.06800718844770771,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "response_time",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.14220404924565752,
+                            "stability": 1.0
+                        }
+                    ]
+                },
+                {
+                    "nodes": [
+                        "request_rate",
+                        "response_time",
+                        "timeout_rate",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> Response time -> Timeout rate -> Service failure",
+                    "total_lag_minutes": 3,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "response_time",
+                            "lag": 1,
+                            "conditional_strength": 0.17790999948866856,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "response_time",
+                            "target": "timeout_rate",
+                            "lag": 1,
+                            "conditional_strength": 0.7149605389439053,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "timeout_rate",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.08619987170265991,
+                            "stability": 1.0
+                        }
+                    ]
+                },
+                {
+                    "nodes": [
+                        "request_rate",
+                        "cpu_usage",
+                        "response_time",
+                        "timeout_rate",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> CPU utilization -> Response time -> Timeout rate -> Service failure",
+                    "total_lag_minutes": 4,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "cpu_usage",
+                            "lag": 1,
+                            "conditional_strength": 0.8906285207826772,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "cpu_usage",
+                            "target": "response_time",
+                            "lag": 1,
+                            "conditional_strength": 0.13365518898466253,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "response_time",
+                            "target": "timeout_rate",
+                            "lag": 1,
+                            "conditional_strength": 0.7149605389439053,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "timeout_rate",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.08619987170265991,
+                            "stability": 1.0
+                        }
+                    ]
+                },
+                {
+                    "nodes": [
+                        "request_rate",
+                        "cpu_usage",
+                        "timeout_rate",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> CPU utilization -> Timeout rate -> Service failure",
+                    "total_lag_minutes": 4,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "cpu_usage",
+                            "lag": 1,
+                            "conditional_strength": 0.8906285207826772,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "cpu_usage",
+                            "target": "timeout_rate",
+                            "lag": 2,
+                            "conditional_strength": -0.10734189602896659,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "timeout_rate",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.08619987170265991,
+                            "stability": 1.0
+                        }
+                    ]
+                },
+                {
+                    "nodes": [
+                        "request_rate",
+                        "db_utilization",
+                        "response_time",
+                        "timeout_rate",
+                        "service_failure"
+                    ],
+                    "path": "Incoming traffic -> Database utilization -> Response time -> Timeout rate -> Service failure",
+                    "total_lag_minutes": 4,
+                    "minimum_edge_stability": 1.0,
+                    "edge_evidence": [
+                        {
+                            "source": "request_rate",
+                            "target": "db_utilization",
+                            "lag": 1,
+                            "conditional_strength": 0.8835993819085356,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "db_utilization",
+                            "target": "response_time",
+                            "lag": 1,
+                            "conditional_strength": 0.13275355626692129,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "response_time",
+                            "target": "timeout_rate",
+                            "lag": 1,
+                            "conditional_strength": 0.7149605389439053,
+                            "stability": 1.0
+                        },
+                        {
+                            "source": "timeout_rate",
+                            "target": "service_failure",
+                            "lag": 1,
+                            "conditional_strength": 0.08619987170265991,
+                            "stability": 1.0
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "downstream_effects": [
+        {
+            "variable": "request_rate",
+            "label": "Incoming traffic",
+            "baseline": 895.2956040767864,
+            "after_intervention": 671.4717030575898,
+            "absolute_change": -223.82390101919657,
+            "relative_change_pct": -24.999999999999996,
+            "unit": "requests/sec"
+        },
+        {
+            "variable": "cpu_capacity",
+            "label": "CPU capacity",
+            "baseline": 64.40169565232084,
+            "after_intervention": 64.40169565232084,
+            "absolute_change": 0.0,
+            "relative_change_pct": 0.0,
+            "unit": "capacity units"
+        },
+        {
+            "variable": "db_capacity",
+            "label": "Database capacity",
+            "baseline": 100.40709774687623,
+            "after_intervention": 100.40709774687623,
+            "absolute_change": 0.0,
+            "relative_change_pct": 0.0,
+            "unit": "capacity units"
+        },
+        {
+            "variable": "cpu_usage",
+            "label": "CPU utilization",
+            "baseline": 98.84524489621917,
+            "after_intervention": 98.81193862667467,
+            "absolute_change": -0.03330626954449656,
+            "relative_change_pct": -0.03369536853236176,
+            "unit": "%"
+        },
+        {
+            "variable": "memory_usage",
+            "label": "Memory utilization",
+            "baseline": 69.87227323730562,
+            "after_intervention": 58.83824282487216,
+            "absolute_change": -11.03403041243346,
+            "relative_change_pct": -15.791715227238754,
+            "unit": "%"
+        },
+        {
+            "variable": "db_utilization",
+            "label": "Database utilization",
+            "baseline": 81.52162471822386,
+            "after_intervention": 63.58693350959992,
+            "absolute_change": -17.93469120862394,
+            "relative_change_pct": -21.999918758506666,
+            "unit": "%"
+        },
+        {
+            "variable": "network_latency",
+            "label": "Network latency",
+            "baseline": 20.647907085829278,
+            "after_intervention": 20.647907085829278,
+            "absolute_change": 0.0,
+            "relative_change_pct": 0.0,
+            "unit": "ms"
+        },
+        {
+            "variable": "response_time",
+            "label": "Response time",
+            "baseline": 295.00975577616265,
+            "after_intervention": 203.71390258814725,
+            "absolute_change": -91.2958531880154,
+            "relative_change_pct": -30.946723422016497,
+            "unit": "ms"
+        },
+        {
+            "variable": "timeout_rate",
+            "label": "Timeout rate",
+            "baseline": 21.057597760082896,
+            "after_intervention": 10.461342943707791,
+            "absolute_change": -10.596254816375104,
+            "relative_change_pct": -50.32034013139679,
+            "unit": "%"
+        },
+        {
+            "variable": "alert_score",
+            "label": "Alert score",
+            "baseline": 72.54271978385792,
+            "after_intervention": 35.49692831667198,
+            "absolute_change": -37.045791467185936,
+            "relative_change_pct": -51.06755244022337,
+            "unit": "score"
+        }
+    ],
+    "uncertainty": {
+        "baseline_mean_risk_pct": 78.13378383998442,
+        "intervention_mean_risk_pct": 27.23893427971501,
+        "mean_risk_reduction_pp": 50.89484956026942,
+        "risk_p05_pct": 24.937256394645363,
+        "risk_p95_pct": 29.556900474715707,
+        "reduction_p05_pp": 49.22242306399863,
+        "reduction_p95_pp": 52.56202905491937,
+        "risk_p90_pct": 28.909860694837366,
+        "safety_margin_pp": 10.0,
+        "conservative_risk_pct": 38.90986069483736,
+        "target_risk_pct": 40.0,
+        "simulated_target_attainment_pct": 100.0,
+        "conservative_target_met": true,
+        "monte_carlo_paths": 128
+    },
+    "training_range_warnings": {},
+    "checks": {
+        "optimizer_result_reproduced": true,
+        "marginal_training_support_passed": true,
+        "conservative_target_met": true
+    },
+    "limitations": [
+        "Causal paths are graph-supported candidates, not independently identified path effects.",
+        "Edge stability is historical consistency, not probability of causality.",
+        "Monte Carlo intervals represent variability conditional on the fitted model.",
+        "The safety margin is an engineering assumption, not a statistically calibrated guarantee.",
+        "Training-range checks do not establish joint distribution support.",
+        "Results are validated on synthetic data, not production infrastructure."
+    ]
+}

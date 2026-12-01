@@ -1,0 +1,71 @@
+{
+    "project": "CausalTwin",
+    "run_id": "20261201T135339_478698Z",
+    "python": "3.13.9",
+    "timing_definition": "Full script wall-clock time including startup, data loading, training/discovery, evaluation and artifact writing; excludes workspace copy",
+    "memory_definition": "Maximum sampled sum of RSS across launched Python process and its descendants, MiB, approximately 100 ms polling; shared pages may be counted more than once; not GPU or total system memory",
+    "isolation": "Separate temporary copy per stage using original data and artifact snapshots",
+    "stages": [
+        {
+            "stage": "failure_prediction",
+            "script": "failure_predictor.py",
+            "status": "completed",
+            "exit_code": 0,
+            "wall_time_seconds": 6.487,
+            "peak_process_tree_rss_mib": 173.96,
+            "peak_sampled_process_count": 2,
+            "child_process_observed": true,
+            "memory_samples": 49,
+            "log_file": "benchmarks/training_logs/20261201T135339_478698Z/failure_prediction.log"
+        },
+        {
+            "stage": "causal_discovery",
+            "script": "causal_discovery.py",
+            "status": "completed",
+            "exit_code": 0,
+            "wall_time_seconds": 16.524,
+            "peak_process_tree_rss_mib": 236.39,
+            "peak_sampled_process_count": 2,
+            "child_process_observed": true,
+            "memory_samples": 137,
+            "log_file": "benchmarks/training_logs/20261201T135339_478698Z/causal_discovery.log"
+        },
+        {
+            "stage": "causal_refinement",
+            "script": "causal_refinement.py",
+            "status": "completed",
+            "exit_code": 0,
+            "wall_time_seconds": 13.397,
+            "peak_process_tree_rss_mib": 231.03,
+            "peak_sampled_process_count": 2,
+            "child_process_observed": true,
+            "memory_samples": 114,
+            "log_file": "benchmarks/training_logs/20261201T135339_478698Z/causal_refinement.log"
+        },
+        {
+            "stage": "structural_model",
+            "script": "structural_model.py",
+            "status": "completed",
+            "exit_code": 0,
+            "wall_time_seconds": 4.606,
+            "peak_process_tree_rss_mib": 160.89,
+            "peak_sampled_process_count": 2,
+            "child_process_observed": true,
+            "memory_samples": 39,
+            "log_file": "benchmarks/training_logs/20261201T135339_478698Z/structural_model.log"
+        },
+        {
+            "stage": "model_adaptation",
+            "script": "model_adaptation.py",
+            "status": "completed",
+            "exit_code": 0,
+            "wall_time_seconds": 12.888,
+            "peak_process_tree_rss_mib": 208.09,
+            "peak_sampled_process_count": 2,
+            "child_process_observed": true,
+            "memory_samples": 111,
+            "log_file": "benchmarks/training_logs/20261201T135339_478698Z/model_adaptation.log"
+        }
+    ],
+    "original_data_and_artifacts_preserved": true
+}

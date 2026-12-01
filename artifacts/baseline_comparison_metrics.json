@@ -1,0 +1,118 @@
+{
+    "prediction_comparison": [
+        {
+            "scope": "all_candidates",
+            "model": "causal_twin",
+            "risk_evaluations": 108,
+            "operational_evaluations": 72,
+            "mean_risk_error_pp": 2.6199074221,
+            "mean_effect_error_pp": 3.4810878718,
+            "maximum_effect_error_pp": 35.7760002739,
+            "predicted_below_target_count": 49,
+            "false_safe_count": 4
+        },
+        {
+            "scope": "all_candidates",
+            "model": "traditional_ml",
+            "risk_evaluations": 108,
+            "operational_evaluations": 72,
+            "mean_risk_error_pp": 10.9515214472,
+            "mean_effect_error_pp": 14.2435386397,
+            "maximum_effect_error_pp": 68.5988632987,
+            "predicted_below_target_count": 36,
+            "false_safe_count": 0
+        },
+        {
+            "scope": "supported_only",
+            "model": "causal_twin",
+            "risk_evaluations": 61,
+            "operational_evaluations": 29,
+            "mean_risk_error_pp": 2.6342487812,
+            "mean_effect_error_pp": 4.9255347755,
+            "maximum_effect_error_pp": 35.7760002739,
+            "predicted_below_target_count": 20,
+            "false_safe_count": 3
+        },
+        {
+            "scope": "supported_only",
+            "model": "traditional_ml",
+            "risk_evaluations": 61,
+            "operational_evaluations": 29,
+            "mean_risk_error_pp": 13.3711909011,
+            "mean_effect_error_pp": 23.4441679746,
+            "maximum_effect_error_pp": 68.5988632987,
+            "predicted_below_target_count": 8,
+            "false_safe_count": 0
+        }
+    ],
+    "decision_comparison": [
+        {
+            "scope": "all_candidates",
+            "model": "causal_twin",
+            "total_cases": 18,
+            "decided_cases": 18,
+            "abstained_cases": 0,
+            "coverage_pct": 100.0,
+            "best_action_match_pct": 83.3333333333,
+            "mean_regret_pp": 0.0
+        },
+        {
+            "scope": "all_candidates",
+            "model": "fixed_traffic_policy",
+            "total_cases": 18,
+            "decided_cases": 18,
+            "abstained_cases": 0,
+            "coverage_pct": 100.0,
+            "best_action_match_pct": 83.3333333333,
+            "mean_regret_pp": 0.0
+        },
+        {
+            "scope": "all_candidates",
+            "model": "traditional_ml",
+            "total_cases": 18,
+            "decided_cases": 18,
+            "abstained_cases": 0,
+            "coverage_pct": 100.0,
+            "best_action_match_pct": 33.3333333333,
+            "mean_regret_pp": 12.4897625344
+        },
+        {
+            "scope": "supported_only",
+            "model": "causal_twin",
+            "total_cases": 18,
+            "decided_cases": 16,
+            "abstained_cases": 2,
+            "coverage_pct": 88.8888888889,
+            "best_action_match_pct": 100.0,
+            "mean_regret_pp": 0.0
+        },
+        {
+            "scope": "supported_only",
+            "model": "fixed_traffic_policy",
+            "total_cases": 18,
+            "decided_cases": 16,
+            "abstained_cases": 2,
+            "coverage_pct": 88.8888888889,
+            "best_action_match_pct": 62.5,
+            "mean_regret_pp": 0.3388630429
+        },
+        {
+            "scope": "supported_only",
+            "model": "traditional_ml",
+            "total_cases": 18,
+            "decided_cases": 16,
+            "abstained_cases": 2,
+            "coverage_pct": 88.8888888889,
+            "best_action_match_pct": 62.5,
+            "mean_regret_pp": 13.9534530443
+        }
+    ],
+    "benchmark_records": 108,
+    "risk_threshold_pct": 40.0,
+    "operational_effect_metrics_exclude": [
+        "baseline",
+        "suppress_alerts"
+    ],
+    "causal_model_retrained": false,
+    "evaluation_mode": "Matched synthetic intervention benchmark"
+}

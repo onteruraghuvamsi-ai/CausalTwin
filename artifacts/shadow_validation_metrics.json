@@ -1,0 +1,27 @@
+{
+    "incident_cases": 24,
+    "total_evaluations": 120,
+    "operational_intervention_evaluations": 96,
+    "original_effect_error_pp": 9.290904808397388,
+    "candidate_effect_error_pp": 0.3847945982787575,
+    "relative_effect_error_improvement_pct": 95.8583732562735,
+    "original_risk_error_pp": 17.174918700281975,
+    "candidate_risk_error_pp": 0.4187059197151574,
+    "maximum_scenario_degradation_pp": -0.4673613915945052,
+    "original_false_safe_count": 8,
+    "candidate_false_safe_count": 0,
+    "original_mean_action_regret_pp": 0.3478360991824876,
+    "candidate_mean_action_regret_pp": 0.0,
+    "approval_checks": {
+        "minimum_effect_improvement_met": true,
+        "scenario_degradation_limit_met": true,
+        "mean_risk_error_not_increased": true,
+        "false_safe_count_not_increased": true,
+        "original_model_preserved": true
+    },
+    "shadow_validation_passed": true,
+    "original_model_preserved": true,
+    "active_model_replaced": false,
+    "full_rollout_validated": false,
+    "validation_mode": "Conditional intervention trajectory scoring"
+}

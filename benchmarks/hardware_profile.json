@@ -1,0 +1,51 @@
+{
+    "project": "CausalTwin",
+    "generated_at": "2026-12-01T19:08:41.723675+05:30",
+    "hardware": {
+        "processor": "12th Gen Intel(R) Core(TM) i7-1255U",
+        "physical_cores": "10",
+        "logical_processors": 12,
+        "installed_ram_gib": "15.63",
+        "graphics_adapters": [
+            "Intel(R) UHD Graphics"
+        ],
+        "architecture": "AMD64",
+        "nvidia_gpu_details": "Unavailable through nvidia-smi"
+    },
+    "software": {
+        "operating_system": "Windows-11-10.0.26300-SP0",
+        "python": "3.13.9",
+        "python_executable": "C:\\Users\\onter\\CausalTwin\\.venv\\Scripts\\python.exe",
+        "nodejs": "v24.4.1",
+        "npm": "11.4.2"
+    },
+    "ai_libraries": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "tigramite": "5.2.10.1",
+        "joblib": "1.6.0",
+        "networkx": "3.7",
+        "matplotlib": "3.11.2",
+        "fastapi": "0.165.0",
+        "uvicorn": "0.55.0",
+        "pydantic": "2.14.4"
+    },
+    "ai_configuration": {
+        "failure_prediction": "Random Forest",
+        "causal_discovery": "PCMCI",
+        "structural_mechanisms": 7,
+        "adaptation_model": "Logistic Regression",
+        "monte_carlo_paths": 128,
+        "forecast_horizon_minutes": 40,
+        "observational_records": 20000,
+        "system_events": 791,
+        "intervention_records": 2000,
+        "data_type": "Synthetic",
+        "compute_mode": "CPU-based ML",
+        "runtime_llm_required": false,
+        "runtime_token_usage": "Not applicable",
+        "vector_database_required": false
+    }
+}

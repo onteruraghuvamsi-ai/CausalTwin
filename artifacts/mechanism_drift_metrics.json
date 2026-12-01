@@ -1,0 +1,16 @@
+{
+    "calibration_streams": 6,
+    "independent_paired_test_cases": 4,
+    "observations_per_stream": 6000,
+    "actual_drift_observation": 3500,
+    "drift_strength": 2.5,
+    "threshold": 2.880533258426608,
+    "drift_detection_rate_pct": 100.0,
+    "stable_false_alarm_rate_pct": 0.0,
+    "pre_drift_false_alarm_rate_pct": 0.0,
+    "mean_detection_delay_minutes": 561.5,
+    "mean_oracle_probability_change_pp": 6.635863709572321,
+    "structural_model_retrained": false,
+    "automatic_graph_update": false,
+    "validation_mode": "Controlled synthetic mechanism shift"
+}

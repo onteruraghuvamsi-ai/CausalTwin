@@ -1,0 +1,863 @@
+{
+    "version": 3,
+    "algorithm": "PCMCI",
+    "mode": "chronological_stream_replay",
+    "window_start": "2026-01-11 10:00:00",
+    "window_end": "2026-01-13 20:19:00",
+    "window_observations": 3500,
+    "nodes": [
+        "request_rate",
+        "cpu_capacity",
+        "db_capacity",
+        "cpu_usage",
+        "memory_usage",
+        "db_utilization",
+        "network_latency",
+        "response_time",
+        "timeout_rate",
+        "service_failure",
+        "alert_score"
+    ],
+    "edges": [
+        {
+            "source": "service_failure",
+            "target": "alert_score",
+            "lag": 1,
+            "strength": 0.9547848407697836,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9853087854660112,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "db_utilization",
+            "lag": 1,
+            "strength": 0.8955365129561444,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9199572302588583,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": 0.8947942122932976,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9473943176684945,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "memory_usage",
+            "lag": 1,
+            "strength": 0.795647318496308,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9556225631400553,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "response_time",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": 0.6642482980219289,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9784164864755207,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "db_capacity",
+            "target": "db_utilization",
+            "lag": 1,
+            "strength": -0.6570499780221201,
+            "adjusted_p_value": 0.0,
+            "correlation": -0.28189249985358333,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "request_rate",
+            "lag": 1,
+            "strength": 0.6123219517179492,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9151654487357379,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "network_latency",
+            "target": "network_latency",
+            "lag": 1,
+            "strength": 0.6116741189687136,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9340110769408373,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "db_capacity",
+            "target": "db_capacity",
+            "lag": 1,
+            "strength": 0.5464809921669257,
+            "adjusted_p_value": 6.81488401858116e-270,
+            "correlation": 0.8587024701531857,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": -0.5213996739533291,
+            "adjusted_p_value": 3.178158250746433e-241,
+            "correlation": -0.2871117443712236,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "network_latency",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.519735902803582,
+            "adjusted_p_value": 3.4325491993587506e-239,
+            "correlation": 0.4580785867542855,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "cpu_capacity",
+            "lag": 1,
+            "strength": 0.5120625291759074,
+            "adjusted_p_value": 1.862738273871191e-231,
+            "correlation": 0.8575356881449692,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "response_time",
+            "lag": 2,
+            "strength": 0.3428669170314691,
+            "adjusted_p_value": 1.7792308530893176e-95,
+            "correlation": 0.9232881039562298,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "timeout_rate",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": 0.27111758194446633,
+            "adjusted_p_value": 2.0315182983132092e-58,
+            "correlation": 0.9164809539948934,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_usage",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": 0.265051587994835,
+            "adjusted_p_value": 5.727729466564908e-56,
+            "correlation": 0.8888216229449313,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_usage",
+            "target": "cpu_usage",
+            "lag": 2,
+            "strength": 0.2112846867281556,
+            "adjusted_p_value": 2.5891469492381144e-35,
+            "correlation": 0.834108557880653,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.20532552723593572,
+            "adjusted_p_value": 2.3608773104120008e-33,
+            "correlation": 0.864529930881849,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "response_time",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": -0.20523107608953856,
+            "adjusted_p_value": 2.9089560525109446e-33,
+            "correlation": 0.9067569877082848,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "cpu_usage",
+            "lag": 2,
+            "strength": -0.20094850593261762,
+            "adjusted_p_value": 5.243553469450528e-32,
+            "correlation": 0.8688248140317054,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "db_utilization",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.17883607964405213,
+            "adjusted_p_value": 2.323697688226595e-25,
+            "correlation": 0.8776873703170921,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "timeout_rate",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": 0.17825177952977703,
+            "adjusted_p_value": 3.865774660145122e-25,
+            "correlation": 0.870983181370561,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_usage",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": -0.16342541759807505,
+            "adjusted_p_value": 3.1473916432823662e-21,
+            "correlation": 0.8975904656010958,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "response_time",
+            "target": "service_failure",
+            "lag": 1,
+            "strength": 0.16231939885239155,
+            "adjusted_p_value": 5.541525237576171e-21,
+            "correlation": 0.8041915023305991,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "cpu_capacity",
+            "lag": 2,
+            "strength": 0.15149175890704658,
+            "adjusted_p_value": 2.2838088011553453e-18,
+            "correlation": 0.8076090180072624,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "db_capacity",
+            "target": "db_capacity",
+            "lag": 2,
+            "strength": 0.1481835913321218,
+            "adjusted_p_value": 1.2849041814102997e-17,
+            "correlation": 0.7964869111826169,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_usage",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.13676562922085164,
+            "adjusted_p_value": 4.6143549573465405e-15,
+            "correlation": 0.9064552764835812,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "network_latency",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": -0.12096082443844906,
+            "adjusted_p_value": 7.100929703625588e-12,
+            "correlation": 0.393246202255891,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "request_rate",
+            "lag": 2,
+            "strength": 0.10747229630902046,
+            "adjusted_p_value": 1.6753905893893437e-09,
+            "correlation": 0.862020089201687,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "network_latency",
+            "target": "network_latency",
+            "lag": 2,
+            "strength": 0.10232680400522923,
+            "adjusted_p_value": 1.1380787315530684e-08,
+            "correlation": 0.8931780054312625,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "response_time",
+            "lag": 2,
+            "strength": -0.1015926829137955,
+            "adjusted_p_value": 1.4811301138574828e-08,
+            "correlation": -0.15484493468141863,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "timeout_rate",
+            "target": "service_failure",
+            "lag": 1,
+            "strength": 0.10072707381662369,
+            "adjusted_p_value": 1.9978763378577727e-08,
+            "correlation": 0.7957380684306986,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "response_time",
+            "target": "response_time",
+            "lag": 2,
+            "strength": 0.09258001828282193,
+            "adjusted_p_value": 3.567239797186984e-07,
+            "correlation": 0.8817656213463712,
+            "direction": "positive",
+            "last_seen_version": 2,
+            "observation_status": "change_pending",
+            "pending_change_windows": 1
+        },
+        {
+            "source": "response_time",
+            "target": "cpu_usage",
+            "lag": 2,
+            "strength": 0.08120640700597401,
+            "adjusted_p_value": 1.1324312187701585e-05,
+            "correlation": 0.755428164985056,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "response_time",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.07562723972463549,
+            "adjusted_p_value": 5.456924224030958e-05,
+            "correlation": 0.9208937995352041,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_usage",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": -0.07532409396894493,
+            "adjusted_p_value": 5.734783260011726e-05,
+            "correlation": 0.8448256610093109,
+            "direction": "negative",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "cpu_usage",
+            "target": "response_time",
+            "lag": 2,
+            "strength": 0.07270584052250412,
+            "adjusted_p_value": 0.00011361410390320636,
+            "correlation": 0.8493162341378243,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "request_rate",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": 0.06812148871860445,
+            "adjusted_p_value": 0.0003650796300166355,
+            "correlation": 0.8812322673914152,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "response_time",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": 0.06349107334577285,
+            "adjusted_p_value": 0.0010971669404057213,
+            "correlation": 0.8005766322786299,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "network_latency",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": 0.055450252758663165,
+            "adjusted_p_value": 0.006407974031684893,
+            "correlation": 0.38460886929572446,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        },
+        {
+            "source": "network_latency",
+            "target": "response_time",
+            "lag": 2,
+            "strength": -0.04802826881395537,
+            "adjusted_p_value": 0.027074324603411172,
+            "correlation": 0.4078651922477094,
+            "direction": "negative",
+            "last_seen_version": 2,
+            "observation_status": "change_pending",
+            "pending_change_windows": 1
+        },
+        {
+            "source": "memory_usage",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.04595994724989388,
+            "adjusted_p_value": 0.03820781252537142,
+            "correlation": 0.8830072721988448,
+            "direction": "positive",
+            "last_seen_version": 3,
+            "observation_status": "observed",
+            "pending_change_windows": 0
+        }
+    ],
+    "raw_window_edge_count": 43,
+    "active_temporal_edges": 41,
+    "active_cross_variable_edges": 27,
+    "pending_changes": 5,
+    "confirmed_changes": [
+        {
+            "version": 3,
+            "source": "request_rate",
+            "target": "timeout_rate",
+            "lag": 2,
+            "change_type": "added",
+            "old_strength": null,
+            "new_strength": 0.06812148871860445,
+            "confirmation_windows": 2
+        },
+        {
+            "version": 3,
+            "source": "response_time",
+            "target": "cpu_usage",
+            "lag": 1,
+            "change_type": "added",
+            "old_strength": null,
+            "new_strength": 0.06349107334577285,
+            "confirmation_windows": 2
+        },
+        {
+            "version": 3,
+            "source": "timeout_rate",
+            "target": "response_time",
+            "lag": 2,
+            "change_type": "removed",
+            "old_strength": 0.044978390403996905,
+            "new_strength": null,
+            "confirmation_windows": 2
+        }
+    ],
+    "event_context": {
+        "new_events": 56,
+        "incident_context": {
+            "cpu_shortage": {
+                "active_minutes": 276,
+                "active_fraction_pct": 7.885714285714286,
+                "currently_active": false
+            },
+            "db_bottleneck": {
+                "active_minutes": 260,
+                "active_fraction_pct": 7.428571428571429,
+                "currently_active": false
+            },
+            "network_congestion": {
+                "active_minutes": 369,
+                "active_fraction_pct": 10.542857142857143,
+                "currently_active": false
+            },
+            "traffic_surge": {
+                "active_minutes": 625,
+                "active_fraction_pct": 17.857142857142858,
+                "currently_active": false
+            }
+        },
+        "event_records": [
+            {
+                "timestamp": "2026-01-12 20:11:00",
+                "event_type": "cpu_shortage",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-12 20:18:00",
+                "event_type": "cpu_shortage",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-12 21:08:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-12 21:40:00",
+                "event_type": "network_congestion",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-12 21:43:00",
+                "event_type": "cpu_shortage",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-12 22:20:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-12 22:46:00",
+                "event_type": "network_congestion",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-12 23:19:00",
+                "event_type": "cpu_shortage",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-12 23:47:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-12 23:51:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 00:04:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 00:15:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 01:05:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 01:10:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 01:57:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 02:13:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 03:07:00",
+                "event_type": "cpu_shortage",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 03:55:00",
+                "event_type": "cpu_shortage",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 04:39:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 04:58:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 06:22:00",
+                "event_type": "cpu_shortage",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 06:27:00",
+                "event_type": "cpu_shortage",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 06:51:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 06:52:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 07:09:00",
+                "event_type": "network_congestion",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 07:36:00",
+                "event_type": "db_bottleneck",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 07:43:00",
+                "event_type": "network_congestion",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 09:09:00",
+                "event_type": "db_bottleneck",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 10:04:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 10:26:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 11:29:00",
+                "event_type": "cpu_shortage",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 11:31:00",
+                "event_type": "cpu_shortage",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 11:47:00",
+                "event_type": "db_bottleneck",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 11:49:00",
+                "event_type": "db_bottleneck",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 11:51:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 12:25:00",
+                "event_type": "cpu_shortage",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 12:36:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 12:42:00",
+                "event_type": "network_congestion",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 12:43:00",
+                "event_type": "cpu_shortage",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 12:50:00",
+                "event_type": "network_congestion",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 13:02:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 13:41:00",
+                "event_type": "network_congestion",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 13:47:00",
+                "event_type": "network_congestion",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 14:12:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 14:48:00",
+                "event_type": "db_bottleneck",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 14:52:00",
+                "event_type": "db_bottleneck",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 17:20:00",
+                "event_type": "traffic_surge",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 17:53:00",
+                "event_type": "cpu_shortage",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 17:56:00",
+                "event_type": "traffic_surge",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 17:58:00",
+                "event_type": "cpu_shortage",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 18:04:00",
+                "event_type": "network_congestion",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 18:15:00",
+                "event_type": "db_bottleneck",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 18:32:00",
+                "event_type": "db_bottleneck",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 18:41:00",
+                "event_type": "network_congestion",
+                "status": "END"
+            },
+            {
+                "timestamp": "2026-01-13 19:05:00",
+                "event_type": "db_bottleneck",
+                "status": "START"
+            },
+            {
+                "timestamp": "2026-01-13 19:24:00",
+                "event_type": "db_bottleneck",
+                "status": "END"
+            }
+        ]
+    },
+    "model_alignment": {
+        "graph_differs_from_training": true,
+        "structural_model_review_required": true,
+        "structural_model_automatically_updated": false
+    }
+}

@@ -1,0 +1,227 @@
+{
+    "model_type": "Temporal Structural Causal Model",
+    "graph_source": "Refined PCMCI graph",
+    "training_observations": 13998,
+    "validation_observations": 3000,
+    "testing_observations": 3000,
+    "external_inputs": [
+        "request_rate",
+        "cpu_capacity",
+        "db_capacity",
+        "network_latency"
+    ],
+    "learned_mechanisms": 7,
+    "maximum_lag": 2,
+    "parents": {
+        "request_rate": [],
+        "cpu_capacity": [],
+        "db_capacity": [],
+        "cpu_usage": [
+            [
+                "cpu_capacity",
+                1
+            ],
+            [
+                "cpu_usage",
+                1
+            ],
+            [
+                "cpu_usage",
+                2
+            ],
+            [
+                "request_rate",
+                1
+            ],
+            [
+                "request_rate",
+                2
+            ]
+        ],
+        "memory_usage": [
+            [
+                "request_rate",
+                1
+            ]
+        ],
+        "db_utilization": [
+            [
+                "db_capacity",
+                1
+            ],
+            [
+                "request_rate",
+                1
+            ]
+        ],
+        "network_latency": [],
+        "response_time": [
+            [
+                "cpu_capacity",
+                2
+            ],
+            [
+                "cpu_usage",
+                1
+            ],
+            [
+                "db_capacity",
+                2
+            ],
+            [
+                "db_utilization",
+                1
+            ],
+            [
+                "memory_usage",
+                1
+            ],
+            [
+                "network_latency",
+                1
+            ],
+            [
+                "network_latency",
+                2
+            ],
+            [
+                "request_rate",
+                1
+            ],
+            [
+                "request_rate",
+                2
+            ],
+            [
+                "response_time",
+                1
+            ],
+            [
+                "timeout_rate",
+                1
+            ],
+            [
+                "timeout_rate",
+                2
+            ]
+        ],
+        "timeout_rate": [
+            [
+                "cpu_usage",
+                1
+            ],
+            [
+                "cpu_usage",
+                2
+            ],
+            [
+                "network_latency",
+                2
+            ],
+            [
+                "response_time",
+                1
+            ],
+            [
+                "response_time",
+                2
+            ],
+            [
+                "timeout_rate",
+                1
+            ],
+            [
+                "timeout_rate",
+                2
+            ]
+        ],
+        "service_failure": [
+            [
+                "network_latency",
+                2
+            ],
+            [
+                "response_time",
+                1
+            ],
+            [
+                "timeout_rate",
+                1
+            ]
+        ],
+        "alert_score": [
+            [
+                "service_failure",
+                1
+            ]
+        ]
+    },
+    "training_ranges": {
+        "request_rate": {
+            "minimum": 271.19625103045615,
+            "maximum": 1028.5497623885747,
+            "p01": 320.19766097994915,
+            "p99": 955.670269674688
+        },
+        "cpu_capacity": {
+            "minimum": 56.05843023535877,
+            "maximum": 110.67380706685047,
+            "p01": 61.672802503640604,
+            "p99": 107.10516743948351
+        },
+        "db_capacity": {
+            "minimum": 50.98667516434807,
+            "maximum": 111.6878460191785,
+            "p01": 56.11003928109942,
+            "p99": 106.80218907837975
+        },
+        "network_latency": {
+            "minimum": 5.0,
+            "maximum": 136.50189945629043,
+            "p01": 8.716394969249547,
+            "p99": 125.12862499529358
+        }
+    },
+    "metrics": {
+        "cpu_usage": {
+            "mae": 2.210609614526492,
+            "rmse": 2.8842106533955407,
+            "r2_score": 0.9795025032596313,
+            "residual_std": 2.8320557291790056
+        },
+        "memory_usage": {
+            "mae": 2.3601545321131514,
+            "rmse": 2.9887274576042198,
+            "r2_score": 0.9231881874599654,
+            "residual_std": 3.0808372579362926
+        },
+        "db_utilization": {
+            "mae": 2.392150363592309,
+            "rmse": 2.9963096556495206,
+            "r2_score": 0.9718859147208079,
+            "residual_std": 2.9973591057725097
+        },
+        "response_time": {
+            "mae": 8.366227015196328,
+            "rmse": 10.509425406065988,
+            "r2_score": 0.9901124592250671,
+            "residual_std": 10.500046480915174
+        },
+        "timeout_rate": {
+            "mae": 0.5733151837656654,
+            "rmse": 0.7608014240832818,
+            "r2_score": 0.9938973190386243,
+            "residual_std": 0.7405772307336032
+        },
+        "service_failure": {
+            "roc_auc": 0.9504887826148111,
+            "brier_score": 0.04857115939875918
+        },
+        "alert_score": {
+            "mae": 3.9179837689163426,
+            "rmse": 4.897791160819071,
+            "r2_score": 0.9735439990014864,
+            "residual_std": 5.042118055169859
+        }
+    }
+}

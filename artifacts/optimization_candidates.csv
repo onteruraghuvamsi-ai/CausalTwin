@@ -1,0 +1,97 @@
+intervention,actions,cost,mean_risk_pct,risk_p05_pct,risk_p90_pct,risk_p95_pct,conservative_risk_pct,risk_reduction_pp,target_satisfied,status,warnings
+No intervention,[],0.0,78.13378383998442,75.21088951489739,80.26756478908423,80.55325900864955,90.26756478908423,0.0,False,target_not_met,
+CPU capacity +5%,"[{'variable': 'cpu_capacity', 'percent': 5}]",1.0,78.08348947795832,75.16114940995315,80.2038193464898,80.53002365664433,90.2038193464898,0.05029436202609361,False,target_not_met,
+Database capacity +5%,,2.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+CPU capacity +10%,"[{'variable': 'cpu_capacity', 'percent': 10}]",2.0,78.03270412260929,75.11512215154711,80.17033044433218,80.4741927837932,90.17033044433218,0.10107971737512855,False,target_not_met,
+CPU capacity +15%,"[{'variable': 'cpu_capacity', 'percent': 15}]",3.0,78.00666008008878,75.10312381087525,80.15930241996466,80.44866909730156,90.15930241996466,0.12712375989563895,False,target_not_met,
+Traffic -5%,"[{'variable': 'request_rate', 'percent': -5}]",3.0,67.73872850887287,64.2847522577222,70.31323295259436,70.72610500423326,80.31323295259436,10.39505533111155,False,target_not_met,
+CPU capacity +5% + Database capacity +5%,,3.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Database capacity +10%,,4.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +20%,"[{'variable': 'cpu_capacity', 'percent': 20}]",4.0,77.99811802092111,75.09995997742843,80.15389935225288,80.44156730211593,90.15389935225288,0.13566581906330555,False,target_not_met,
+CPU capacity +10% + Database capacity +5%,,4.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + CPU capacity +5%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 5}]",4.0,67.57479329470283,64.14289474189341,70.17348702156674,70.55584747459272,80.17348702156674,10.558990545281588,False,target_not_met,
+CPU capacity +25%,"[{'variable': 'cpu_capacity', 'percent': 25}]",5.0,77.99628975088486,75.09913381908282,80.15190615890678,80.44038070399266,90.15190615890678,0.13749408909956173,False,target_not_met,
+CPU capacity +5% + Database capacity +10%,,5.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +15% + Database capacity +5%,,5.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + Database capacity +5%,,5.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + CPU capacity +10%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 10}]",5.0,67.48311191915397,64.01680652991837,70.12000415151752,70.48314038889849,80.12000415151752,10.650671920830447,False,target_not_met,
+Database capacity +15%,,6.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +30%,"[{'variable': 'cpu_capacity', 'percent': 30}]",6.0,77.99128719544746,75.09398943534602,80.15190615890678,80.44038070399266,90.15190615890678,0.14249664453696198,False,target_not_met,
+Traffic -10%,"[{'variable': 'request_rate', 'percent': -10}]",6.0,54.9640545459478,51.384420046960486,57.729869834090195,58.23488184466774,67.7298698340902,23.169729294036614,False,target_not_met,
+CPU capacity +10% + Database capacity +10%,,6.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +20% + Database capacity +5%,,6.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + CPU capacity +15%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 15}]",6.0,67.43223615006025,63.961224854502746,70.07740055985899,70.4258887452784,80.07740055985899,10.701547689924169,False,target_not_met,
+CPU capacity +35%,"[{'variable': 'cpu_capacity', 'percent': 35}]",7.0,77.9419338547365,75.00311694221783,80.12767408334948,80.42334272576963,90.12767408334948,0.19184998524791297,False,target_not_met,
+CPU capacity +5% + Database capacity +15%,,7.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +15% + Database capacity +10%,,7.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +25% + Database capacity +5%,,7.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + Database capacity +10%,,7.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+Traffic -5% + CPU capacity +20%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 20}]",7.0,67.42169004693251,63.95652454788858,70.02915066536082,70.4258887452784,80.02915066536082,10.712093793051906,False,target_not_met,
+Traffic -10% + CPU capacity +5%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 5}]",7.0,54.72673950449515,51.08264776422688,57.51885348323231,58.040421464817015,67.5188534832323,23.407044335489267,False,target_not_met,
+Database capacity +20%,,8.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +40%,"[{'variable': 'cpu_capacity', 'percent': 40}]",8.0,77.64020720819371,74.66477275746671,79.88290725202364,80.23804822175822,89.88290725202364,0.49357663179070244,False,target_not_met,
+CPU capacity +10% + Database capacity +15%,,8.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +20% + Database capacity +10%,,8.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +30% + Database capacity +5%,,8.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + CPU capacity +25%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 25}]",8.0,67.398081474835,63.955490875593775,70.0111902024697,70.33375147984715,80.0111902024697,10.735702365149422,False,target_not_met,
+Traffic -10% + Database capacity +5%,,8.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -10% + CPU capacity +10%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 10}]",8.0,54.65221364327877,50.99017522354885,57.475737196633574,57.930270631616125,67.47573719663357,23.481570196705647,False,target_not_met,
+CPU capacity +45%,"[{'variable': 'cpu_capacity', 'percent': 45}]",9.0,77.13129695787515,74.15044148954003,79.3347640183486,79.77569358289442,89.3347640183486,1.0024868821092667,False,target_not_met,
+Traffic -15%,"[{'variable': 'request_rate', 'percent': -15}]",9.0,42.16672343217763,38.67485655274793,44.78803321553014,45.50680509293225,54.78803321553014,35.967060407806784,False,target_not_met,
+CPU capacity +5% + Database capacity +20%,,9.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +15% + Database capacity +15%,,9.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +25% + Database capacity +10%,,9.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +35% + Database capacity +5%,,9.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + Database capacity +15%,,9.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+Traffic -5% + CPU capacity +30%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 30}]",9.0,67.27417779705237,63.820489535981835,69.89115263070275,70.17091235514242,79.89115263070275,10.859606042932043,False,target_not_met,
+Traffic -10% + CPU capacity +15%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 15}]",9.0,54.604032350417704,50.92894415294366,57.43987602423701,57.896651056369116,67.43987602423701,23.529751489566713,False,target_not_met,
+Database capacity +25%,,10.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +50%,"[{'variable': 'cpu_capacity', 'percent': 50}]",10.0,76.16557823322796,73.1215500938282,78.40211257908193,78.92832247490868,88.40211257908193,1.968205606756456,False,target_not_met,
+CPU capacity +10% + Database capacity +20%,,10.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +20% + Database capacity +15%,,10.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +30% + Database capacity +10%,,10.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +40% + Database capacity +5%,,10.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + CPU capacity +35%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 35}]",10.0,66.98978978293049,63.643339830405274,69.56009749540952,69.89256729713377,79.56009749540952,11.14399405705393,False,target_not_met,
+Traffic -10% + Database capacity +10%,,10.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+Traffic -10% + CPU capacity +20%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 20}]",10.0,54.56958578868849,50.92281169309707,57.31668777473745,57.87656825512962,67.31668777473746,23.564198051295925,False,target_not_met,
+Traffic -15% + CPU capacity +5%,"[{'variable': 'request_rate', 'percent': -15}, {'variable': 'cpu_capacity', 'percent': 5}]",10.0,41.89129115404437,38.45741343538261,44.4578608094161,45.25022038421819,54.4578608094161,36.24249268594005,False,target_not_met,
+CPU capacity +5% + Database capacity +25%,,11.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +15% + Database capacity +20%,,11.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +25% + Database capacity +15%,,11.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +35% + Database capacity +10%,,11.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +45% + Database capacity +5%,,11.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + Database capacity +20%,,11.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+Traffic -5% + CPU capacity +40%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 40}]",11.0,66.12465483806125,62.80793502237144,68.59305911222444,69.20361925087704,78.59305911222444,12.00912900192317,False,target_not_met,
+Traffic -10% + CPU capacity +25%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 25}]",11.0,54.33424183168298,50.890714202733704,57.13046007894025,57.56130437273246,67.13046007894025,23.799542008301437,False,target_not_met,
+Traffic -15% + Database capacity +5%,,11.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -15% + CPU capacity +10%,"[{'variable': 'request_rate', 'percent': -15}, {'variable': 'cpu_capacity', 'percent': 10}]",11.0,41.81697838855403,38.353784304689,44.29978847604751,45.13232589822559,54.29978847604751,36.31680545143039,False,target_not_met,
+Traffic -20%,"[{'variable': 'request_rate', 'percent': -20}]",12.0,32.70140259421781,29.782904220389963,34.86756031573671,35.522371946638636,44.86756031573671,45.43238124576661,False,target_not_met,
+CPU capacity +10% + Database capacity +25%,,12.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +20% + Database capacity +20%,,12.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +30% + Database capacity +15%,,12.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +40% + Database capacity +10%,,12.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+CPU capacity +50% + Database capacity +5%,,12.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -5% + CPU capacity +45%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 45}]",12.0,65.09985120168736,61.843168635096816,67.62594559974627,67.9362579185707,77.62594559974627,13.03393263829706,False,target_not_met,
+Traffic -10% + Database capacity +15%,,12.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+Traffic -10% + CPU capacity +30%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 30}]",12.0,53.92686520976061,50.56042892188248,56.69737280413149,57.165438973951225,66.69737280413149,24.20691863022381,False,target_not_met,
+Traffic -15% + CPU capacity +15%,"[{'variable': 'request_rate', 'percent': -15}, {'variable': 'cpu_capacity', 'percent': 15}]",12.0,41.74559781664351,38.251115014848864,44.20729990220522,45.081365264600855,54.20729990220522,36.38818602334091,False,target_not_met,
+CPU capacity +15% + Database capacity +25%,,13.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +25% + Database capacity +20%,,13.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +35% + Database capacity +15%,,13.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +45% + Database capacity +10%,,13.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+Traffic -5% + Database capacity +25%,,13.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+Traffic -5% + CPU capacity +50%,"[{'variable': 'request_rate', 'percent': -5}, {'variable': 'cpu_capacity', 'percent': 50}]",13.0,63.00729024701049,59.576976222254956,65.63214671450321,66.0326576546486,75.63214671450321,15.12649359297393,False,target_not_met,
+Traffic -10% + CPU capacity +35%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 35}]",13.0,53.05069141644226,49.438273337690234,55.70901879277205,56.22876590607903,65.70901879277204,25.083092423542155,False,target_not_met,
+Traffic -15% + Database capacity +10%,,13.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+Traffic -15% + CPU capacity +20%,"[{'variable': 'request_rate', 'percent': -15}, {'variable': 'cpu_capacity', 'percent': 20}]",13.0,41.47893256068991,37.969309922260315,43.97639206518348,44.67670209559141,53.97639206518348,36.654851279294505,False,target_not_met,
+Traffic -20% + CPU capacity +5%,"[{'variable': 'request_rate', 'percent': -20}, {'variable': 'cpu_capacity', 'percent': 5}]",13.0,32.43683959213638,29.51719571104983,34.572958978167954,35.20700331224473,44.572958978167954,45.69694424784804,False,target_not_met,
+CPU capacity +20% + Database capacity +25%,,14.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +30% + Database capacity +20%,,14.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+CPU capacity +40% + Database capacity +15%,,14.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 77.5}]"
+CPU capacity +50% + Database capacity +10%,,14.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 35.0}]"
+Traffic -10% + Database capacity +20%,,14.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 100.0}]"
+Traffic -10% + CPU capacity +40%,"[{'variable': 'request_rate', 'percent': -10}, {'variable': 'cpu_capacity', 'percent': 40}]",14.0,51.269602312435545,47.83718582100003,54.1696785211571,54.53181578089297,64.1696785211571,26.864181527548872,False,target_not_met,
+Traffic -15% + CPU capacity +25%,"[{'variable': 'request_rate', 'percent': -15}, {'variable': 'cpu_capacity', 'percent': 25}]",14.0,40.840186769362155,37.3386602531284,43.353841200349144,44.14439427307195,53.353841200349144,37.29359707062226,False,target_not_met,
+Traffic -20% + Database capacity +5%,,14.0,,,,,,,,unsupported,"[{""variable"": ""db_capacity"", ""outside_range_pct"": 2.5}]"
+Traffic -20% + CPU capacity +10%,"[{'variable': 'request_rate', 'percent': -20}, {'variable': 'cpu_capacity', 'percent': 10}]",14.0,32.27002379351579,29.438331758853177,34.40957083404894,35.06724398048814,44.40957083404894,45.86376004646863,False,target_not_met,
+Traffic -25%,"[{'variable': 'request_rate', 'percent': -25}]",15.0,27.23893427971501,24.937256394645363,28.909860694837366,29.556900474715707,38.90986069483736,50.89484956026941,True,feasible,

@@ -1,0 +1,67 @@
+{
+    "validation_mode": "Full learned rollout with planned external inputs under synthetic failure drift",
+    "test_seeds": [
+        9601,
+        9602,
+        9603,
+        9604
+    ],
+    "incident_cases": 24,
+    "evaluations_per_model": 120,
+    "monte_carlo_paths": 128,
+    "forecast_horizon": 40,
+    "warmup": 10,
+    "risk_target_pct": 40.0,
+    "all_operational_actions": {
+        "evaluations": 96,
+        "original_effect_error_pp": 12.487143098744028,
+        "original_risk_error_pp": 20.407077109327247,
+        "original_false_safe_count": 12,
+        "original_below_target_count": 64,
+        "original_false_safe_rate_pct": 18.75,
+        "candidate_effect_error_pp": 0.5957732784918361,
+        "candidate_risk_error_pp": 0.6016611768860066,
+        "candidate_false_safe_count": 0,
+        "candidate_below_target_count": 52,
+        "candidate_false_safe_rate_pct": 0.0,
+        "relative_effect_error_improvement_pct": 95.22890645377676
+    },
+    "supported_only": {
+        "evaluations": 35,
+        "original_effect_error_pp": 18.45751224050141,
+        "original_risk_error_pp": 28.64608558848665,
+        "original_false_safe_count": 10,
+        "original_below_target_count": 21,
+        "original_false_safe_rate_pct": 47.61904761904762,
+        "candidate_effect_error_pp": 0.8514587408980615,
+        "candidate_risk_error_pp": 0.9119304484496507,
+        "candidate_false_safe_count": 0,
+        "candidate_below_target_count": 11,
+        "candidate_false_safe_rate_pct": 0.0,
+        "relative_effect_error_improvement_pct": 95.38692576874091
+    },
+    "training_support_rate_pct": 36.458333333333336,
+    "maximum_scenario_degradation_pp": -0.49735669549993117,
+    "mean_action_regret_pp": {
+        "original": 0.0,
+        "candidate": 0.0
+    },
+    "approval_checks": {
+        "all_expected_evaluations_completed": true,
+        "minimum_effect_improvement_met": true,
+        "scenario_degradation_limit_met": true,
+        "mean_risk_error_not_increased": true,
+        "false_safe_count_not_increased": true,
+        "mean_regret_not_materially_increased": true,
+        "original_model_preserved": true,
+        "candidate_artifact_preserved": true
+    },
+    "full_rollout_validation_passed": true,
+    "original_model_sha256": "1c9fa494466542ab295a776264090e243f29716615d44722361044934144ab58",
+    "candidate_sha256": "d268fe9cc8dc47fb5477b376c08457ebce9d85681b63fc3ef4dd4dba07dbca09",
+    "active_model_replaced": false,
+    "production_validated": false,
+    "stable_regime_evaluated": false,
+    "reliability_guard_recalibrated": false,
+    "shadow_candidate_fingerprint_verified": false
+}

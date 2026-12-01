@@ -1,0 +1,42 @@
+
+FROM node:24.4.1-bookworm-slim AS frontend-build
+
+WORKDIR /frontend
+
+COPY frontend/package.json frontend/package-lock.json ./
+
+RUN npm ci --no-audit --no-fund
+
+COPY frontend/ ./
+
+ENV VITE_API_BASE_URL=/
+
+RUN npm run build
+
+
+FROM python:3.13.9-slim
+
+WORKDIR /app
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1 \
+    OMP_NUM_THREADS=1 \
+    OPENBLAS_NUM_THREADS=1 \
+    MKL_NUM_THREADS=1 \
+    MPLBACKEND=Agg \
+    PORT=10000
+
+COPY requirements.txt .
+
+RUN python -m pip install -r requirements.txt
+
+COPY backend/ ./backend/
+COPY data/ ./data/
+COPY artifacts/ ./artifacts/
+
+COPY --from=frontend-build /frontend/dist /app/web
+
+EXPOSE 10000
+
+CMD ["sh", "-c", "exec python -m uvicorn cloud_main:app --app-dir backend --host 0.0.0.0 --port ${PORT:-10000} --workers 1"]

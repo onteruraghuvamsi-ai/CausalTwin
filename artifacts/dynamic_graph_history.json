@@ -1,0 +1,77 @@
+{
+    "window_size": 3500,
+    "update_interval": 1500,
+    "confirmation_windows": 2,
+    "versions": [
+        {
+            "version": 0,
+            "window_start": "2026-01-01 00:00:00",
+            "window_end": "2026-01-10 17:19:00",
+            "window_observations": 14000,
+            "temporal_edges": 39,
+            "cross_variable_edges": 26,
+            "edges_added": 0,
+            "edges_removed": 0,
+            "sign_changes": 0,
+            "pending_changes": 0,
+            "new_events": 555,
+            "model_review_required": false
+        },
+        {
+            "version": 1,
+            "window_start": "2026-01-09 08:00:00",
+            "window_end": "2026-01-11 18:19:00",
+            "window_observations": 3500,
+            "temporal_edges": 39,
+            "cross_variable_edges": 26,
+            "edges_added": 0,
+            "edges_removed": 0,
+            "sign_changes": 0,
+            "pending_changes": 10,
+            "new_events": 61,
+            "model_review_required": false
+        },
+        {
+            "version": 2,
+            "window_start": "2026-01-10 09:00:00",
+            "window_end": "2026-01-12 19:19:00",
+            "window_observations": 3500,
+            "temporal_edges": 40,
+            "cross_variable_edges": 26,
+            "edges_added": 4,
+            "edges_removed": 3,
+            "sign_changes": 0,
+            "pending_changes": 5,
+            "new_events": 60,
+            "model_review_required": true
+        },
+        {
+            "version": 3,
+            "window_start": "2026-01-11 10:00:00",
+            "window_end": "2026-01-13 20:19:00",
+            "window_observations": 3500,
+            "temporal_edges": 41,
+            "cross_variable_edges": 27,
+            "edges_added": 2,
+            "edges_removed": 1,
+            "sign_changes": 0,
+            "pending_changes": 5,
+            "new_events": 56,
+            "model_review_required": true
+        },
+        {
+            "version": 4,
+            "window_start": "2026-01-12 11:00:00",
+            "window_end": "2026-01-14 21:19:00",
+            "window_observations": 3500,
+            "temporal_edges": 42,
+            "cross_variable_edges": 28,
+            "edges_added": 1,
+            "edges_removed": 0,
+            "sign_changes": 0,
+            "pending_changes": 8,
+            "new_events": 59,
+            "model_review_required": true
+        }
+    ]
+}

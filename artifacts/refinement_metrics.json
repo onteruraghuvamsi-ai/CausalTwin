@@ -1,0 +1,336 @@
+{
+    "raw_pcmci": {
+        "cross_variable_edges": 46,
+        "true_positives": 13,
+        "false_positives": 33,
+        "false_negatives": 0,
+        "precision": 0.2826086956521739,
+        "recall": 1.0,
+        "f1_score": 0.4406779661016949,
+        "structural_hamming_distance": 33,
+        "missing_edges": [],
+        "extra_edges": [
+            [
+                "alert_score",
+                "network_latency",
+                2
+            ],
+            [
+                "cpu_capacity",
+                "response_time",
+                2
+            ],
+            [
+                "cpu_capacity",
+                "service_failure",
+                2
+            ],
+            [
+                "cpu_capacity",
+                "timeout_rate",
+                1
+            ],
+            [
+                "cpu_usage",
+                "response_time",
+                2
+            ],
+            [
+                "cpu_usage",
+                "service_failure",
+                2
+            ],
+            [
+                "cpu_usage",
+                "timeout_rate",
+                1
+            ],
+            [
+                "cpu_usage",
+                "timeout_rate",
+                2
+            ],
+            [
+                "db_capacity",
+                "db_utilization",
+                2
+            ],
+            [
+                "db_capacity",
+                "response_time",
+                2
+            ],
+            [
+                "db_utilization",
+                "response_time",
+                2
+            ],
+            [
+                "db_utilization",
+                "timeout_rate",
+                1
+            ],
+            [
+                "db_utilization",
+                "timeout_rate",
+                2
+            ],
+            [
+                "memory_usage",
+                "timeout_rate",
+                2
+            ],
+            [
+                "network_latency",
+                "response_time",
+                2
+            ],
+            [
+                "network_latency",
+                "service_failure",
+                2
+            ],
+            [
+                "network_latency",
+                "timeout_rate",
+                1
+            ],
+            [
+                "network_latency",
+                "timeout_rate",
+                2
+            ],
+            [
+                "request_rate",
+                "cpu_usage",
+                2
+            ],
+            [
+                "request_rate",
+                "response_time",
+                1
+            ],
+            [
+                "request_rate",
+                "response_time",
+                2
+            ],
+            [
+                "request_rate",
+                "service_failure",
+                2
+            ],
+            [
+                "response_time",
+                "cpu_usage",
+                1
+            ],
+            [
+                "response_time",
+                "cpu_usage",
+                2
+            ],
+            [
+                "response_time",
+                "db_utilization",
+                1
+            ],
+            [
+                "response_time",
+                "db_utilization",
+                2
+            ],
+            [
+                "response_time",
+                "timeout_rate",
+                2
+            ],
+            [
+                "service_failure",
+                "timeout_rate",
+                1
+            ],
+            [
+                "timeout_rate",
+                "cpu_usage",
+                1
+            ],
+            [
+                "timeout_rate",
+                "db_utilization",
+                1
+            ],
+            [
+                "timeout_rate",
+                "db_utilization",
+                2
+            ],
+            [
+                "timeout_rate",
+                "response_time",
+                1
+            ],
+            [
+                "timeout_rate",
+                "response_time",
+                2
+            ]
+        ]
+    },
+    "stability_only": {
+        "cross_variable_edges": 26,
+        "true_positives": 13,
+        "false_positives": 13,
+        "false_negatives": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1_score": 0.6666666666666666,
+        "structural_hamming_distance": 13,
+        "missing_edges": [],
+        "extra_edges": [
+            [
+                "cpu_capacity",
+                "response_time",
+                2
+            ],
+            [
+                "cpu_usage",
+                "timeout_rate",
+                1
+            ],
+            [
+                "cpu_usage",
+                "timeout_rate",
+                2
+            ],
+            [
+                "db_capacity",
+                "response_time",
+                2
+            ],
+            [
+                "network_latency",
+                "response_time",
+                2
+            ],
+            [
+                "network_latency",
+                "service_failure",
+                2
+            ],
+            [
+                "network_latency",
+                "timeout_rate",
+                2
+            ],
+            [
+                "request_rate",
+                "cpu_usage",
+                2
+            ],
+            [
+                "request_rate",
+                "response_time",
+                1
+            ],
+            [
+                "request_rate",
+                "response_time",
+                2
+            ],
+            [
+                "response_time",
+                "timeout_rate",
+                2
+            ],
+            [
+                "timeout_rate",
+                "response_time",
+                1
+            ],
+            [
+                "timeout_rate",
+                "response_time",
+                2
+            ]
+        ]
+    },
+    "refined_operational": {
+        "cross_variable_edges": 26,
+        "true_positives": 13,
+        "false_positives": 13,
+        "false_negatives": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1_score": 0.6666666666666666,
+        "structural_hamming_distance": 13,
+        "missing_edges": [],
+        "extra_edges": [
+            [
+                "cpu_capacity",
+                "response_time",
+                2
+            ],
+            [
+                "cpu_usage",
+                "timeout_rate",
+                1
+            ],
+            [
+                "cpu_usage",
+                "timeout_rate",
+                2
+            ],
+            [
+                "db_capacity",
+                "response_time",
+                2
+            ],
+            [
+                "network_latency",
+                "response_time",
+                2
+            ],
+            [
+                "network_latency",
+                "service_failure",
+                2
+            ],
+            [
+                "network_latency",
+                "timeout_rate",
+                2
+            ],
+            [
+                "request_rate",
+                "cpu_usage",
+                2
+            ],
+            [
+                "request_rate",
+                "response_time",
+                1
+            ],
+            [
+                "request_rate",
+                "response_time",
+                2
+            ],
+            [
+                "response_time",
+                "timeout_rate",
+                2
+            ],
+            [
+                "timeout_rate",
+                "response_time",
+                1
+            ],
+            [
+                "timeout_rate",
+                "response_time",
+                2
+            ]
+        ]
+    }
+}

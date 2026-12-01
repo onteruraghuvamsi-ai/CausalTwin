@@ -1,0 +1,32 @@
+{
+    "monte_carlo_paths": 128,
+    "mean_risk_error_pp": 2.6600298824497273,
+    "mean_intervention_effect_error_pp": 1.9604204085446169,
+    "predicted_best_intervention": "reduce_traffic",
+    "oracle_best_intervention": "reduce_traffic",
+    "best_intervention_match": true,
+    "alert_suppression_invariance": true,
+    "range_warnings": {
+        "baseline": {},
+        "increase_cpu": {
+            "cpu_capacity": {
+                "outside_training_range_pct": 0.7142857142857143,
+                "training_min": 56.05843023535877,
+                "training_max": 110.67380706685047,
+                "simulated_min": 88.31088665961471,
+                "simulated_max": 111.04560124897216
+            }
+        },
+        "increase_database": {
+            "db_capacity": {
+                "outside_training_range_pct": 100.0,
+                "training_min": 50.98667516434807,
+                "training_max": 111.6878460191785,
+                "simulated_min": 113.95904330569613,
+                "simulated_max": 135.22819724096226
+            }
+        },
+        "reduce_traffic": {},
+        "suppress_alerts": {}
+    }
+}

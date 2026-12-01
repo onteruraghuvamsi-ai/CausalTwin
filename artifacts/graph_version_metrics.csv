@@ -1,0 +1,6 @@
+version,window_start,window_end,window_observations,temporal_edges,cross_variable_edges,edges_added,edges_removed,sign_changes,pending_changes,new_events,model_review_required
+0,2026-01-01 00:00:00,2026-01-10 17:19:00,14000,39,26,0,0,0,0,555,False
+1,2026-01-09 08:00:00,2026-01-11 18:19:00,3500,39,26,0,0,0,10,61,False
+2,2026-01-10 09:00:00,2026-01-12 19:19:00,3500,40,26,4,3,0,5,60,True
+3,2026-01-11 10:00:00,2026-01-13 20:19:00,3500,41,27,2,1,0,5,56,True
+4,2026-01-12 11:00:00,2026-01-14 21:19:00,3500,42,28,1,0,0,8,59,True

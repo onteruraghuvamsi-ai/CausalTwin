@@ -1,0 +1,38 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+
+# Frontend
+node_modules/
+dist/
+npm-debug.log*
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.bak
+*.tmp
+*.log
+*.zip
+
+# Benchmark execution logs
+benchmarks/training_logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db

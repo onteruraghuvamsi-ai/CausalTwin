@@ -1,0 +1,562 @@
+{
+    "algorithm": "PCMCI",
+    "independence_test": "ParCorr",
+    "maximum_lag": 2,
+    "significance_level": 0.05,
+    "multiple_testing_correction": "fdr_bh",
+    "nodes": [
+        "request_rate",
+        "cpu_capacity",
+        "db_capacity",
+        "cpu_usage",
+        "memory_usage",
+        "db_utilization",
+        "network_latency",
+        "response_time",
+        "timeout_rate",
+        "service_failure",
+        "alert_score"
+    ],
+    "edges": [
+        {
+            "source": "service_failure",
+            "target": "alert_score",
+            "lag": 1,
+            "strength": 0.9545914626563816,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9845917777897732,
+            "direction": "positive"
+        },
+        {
+            "source": "request_rate",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": 0.8906285207826772,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.951949959183996,
+            "direction": "positive"
+        },
+        {
+            "source": "request_rate",
+            "target": "db_utilization",
+            "lag": 1,
+            "strength": 0.8835993819085356,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9094957211098043,
+            "direction": "positive"
+        },
+        {
+            "source": "request_rate",
+            "target": "memory_usage",
+            "lag": 1,
+            "strength": 0.7720037092213013,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9566762784476613,
+            "direction": "positive"
+        },
+        {
+            "source": "response_time",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": 0.7149605389439053,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9795618677252868,
+            "direction": "positive"
+        },
+        {
+            "source": "db_capacity",
+            "target": "db_utilization",
+            "lag": 1,
+            "strength": -0.6429611068389776,
+            "adjusted_p_value": 0.0,
+            "correlation": -0.41048072833065213,
+            "direction": "negative"
+        },
+        {
+            "source": "request_rate",
+            "target": "request_rate",
+            "lag": 1,
+            "strength": 0.5931908588128935,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.924468957751316,
+            "direction": "positive"
+        },
+        {
+            "source": "network_latency",
+            "target": "network_latency",
+            "lag": 1,
+            "strength": 0.5878780959355232,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.9059003952804212,
+            "direction": "positive"
+        },
+        {
+            "source": "db_capacity",
+            "target": "db_capacity",
+            "lag": 1,
+            "strength": 0.561044218451351,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.899862694406774,
+            "direction": "positive"
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": -0.5401378038357153,
+            "adjusted_p_value": 0.0,
+            "correlation": -0.2579106787969523,
+            "direction": "negative"
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "cpu_capacity",
+            "lag": 1,
+            "strength": 0.503461043661092,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.8437750761455033,
+            "direction": "positive"
+        },
+        {
+            "source": "network_latency",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.49783666536991283,
+            "adjusted_p_value": 0.0,
+            "correlation": 0.31538563781229345,
+            "direction": "positive"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": 0.26633065472102446,
+            "adjusted_p_value": 2.6372706827982293e-224,
+            "correlation": 0.9197314473016158,
+            "direction": "positive"
+        },
+        {
+            "source": "cpu_usage",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": 0.2570709760036959,
+            "adjusted_p_value": 1.184272444103065e-208,
+            "correlation": 0.8978111869973594,
+            "direction": "positive"
+        },
+        {
+            "source": "request_rate",
+            "target": "response_time",
+            "lag": 2,
+            "strength": 0.24698955729772104,
+            "adjusted_p_value": 4.025956790172417e-192,
+            "correlation": 0.9339905808125765,
+            "direction": "positive"
+        },
+        {
+            "source": "cpu_usage",
+            "target": "cpu_usage",
+            "lag": 2,
+            "strength": 0.21327819464745418,
+            "adjusted_p_value": 2.1998728866292376e-142,
+            "correlation": 0.854787043482875,
+            "direction": "positive"
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "cpu_capacity",
+            "lag": 2,
+            "strength": 0.18011338257364945,
+            "adjusted_p_value": 3.412635782148312e-101,
+            "correlation": 0.7923863765784688,
+            "direction": "positive"
+        },
+        {
+            "source": "request_rate",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.17790999948866856,
+            "adjusted_p_value": 1.203873621300689e-98,
+            "correlation": 0.8811329072561672,
+            "direction": "positive"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": 0.15773573686020625,
+            "adjusted_p_value": 2.0397143171963237e-77,
+            "correlation": 0.8798062212049216,
+            "direction": "positive"
+        },
+        {
+            "source": "db_capacity",
+            "target": "db_capacity",
+            "lag": 2,
+            "strength": 0.15529212363416955,
+            "adjusted_p_value": 3.594162774477602e-75,
+            "correlation": 0.8540439047132685,
+            "direction": "positive"
+        },
+        {
+            "source": "network_latency",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": -0.15431440312552358,
+            "adjusted_p_value": 3.4444092962808583e-74,
+            "correlation": 0.24641846250691526,
+            "direction": "negative"
+        },
+        {
+            "source": "request_rate",
+            "target": "cpu_usage",
+            "lag": 2,
+            "strength": -0.14950704828721564,
+            "adjusted_p_value": 1.1208372551374427e-69,
+            "correlation": 0.8800798077407604,
+            "direction": "negative"
+        },
+        {
+            "source": "response_time",
+            "target": "service_failure",
+            "lag": 1,
+            "strength": 0.14220404924565752,
+            "adjusted_p_value": 4.97969206554685e-63,
+            "correlation": 0.8008904900561579,
+            "direction": "positive"
+        },
+        {
+            "source": "response_time",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.14089424865748124,
+            "adjusted_p_value": 7.12680426297324e-62,
+            "correlation": 0.9233081869592531,
+            "direction": "positive"
+        },
+        {
+            "source": "network_latency",
+            "target": "network_latency",
+            "lag": 2,
+            "strength": 0.13526782308161797,
+            "adjusted_p_value": 3.782401317326229e-57,
+            "correlation": 0.8550422085205356,
+            "direction": "positive"
+        },
+        {
+            "source": "cpu_usage",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.13365518898466253,
+            "adjusted_p_value": 9.260948435826211e-56,
+            "correlation": 0.9183596853741515,
+            "direction": "positive"
+        },
+        {
+            "source": "request_rate",
+            "target": "request_rate",
+            "lag": 2,
+            "strength": 0.13276407361992942,
+            "adjusted_p_value": 4.3277951398435495e-55,
+            "correlation": 0.8829665482886635,
+            "direction": "positive"
+        },
+        {
+            "source": "db_utilization",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.13275355626692129,
+            "adjusted_p_value": 4.654851550671826e-55,
+            "correlation": 0.8900627499799689,
+            "direction": "positive"
+        },
+        {
+            "source": "response_time",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": -0.1286851431025064,
+            "adjusted_p_value": 9.876341766142794e-52,
+            "correlation": 0.912307364486772,
+            "direction": "negative"
+        },
+        {
+            "source": "cpu_usage",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": -0.10734189602896659,
+            "adjusted_p_value": 3.417081727207118e-36,
+            "correlation": 0.9064441514695124,
+            "direction": "negative"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "service_failure",
+            "lag": 1,
+            "strength": 0.08619987170265991,
+            "adjusted_p_value": 1.3999062603088926e-23,
+            "correlation": 0.7888692265349306,
+            "direction": "positive"
+        },
+        {
+            "source": "network_latency",
+            "target": "response_time",
+            "lag": 2,
+            "strength": -0.08609671940094238,
+            "adjusted_p_value": 1.5329753080487447e-23,
+            "correlation": 0.28867119240536504,
+            "direction": "negative"
+        },
+        {
+            "source": "db_capacity",
+            "target": "response_time",
+            "lag": 2,
+            "strength": -0.07729285139299416,
+            "adjusted_p_value": 4.107874570174944e-19,
+            "correlation": -0.13160829974580343,
+            "direction": "negative"
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "response_time",
+            "lag": 2,
+            "strength": -0.06803890903138136,
+            "adjusted_p_value": 5.717785210192225e-15,
+            "correlation": -0.11234280149731321,
+            "direction": "negative"
+        },
+        {
+            "source": "memory_usage",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.06800718844770771,
+            "adjusted_p_value": 5.717785210192225e-15,
+            "correlation": 0.8965495797692581,
+            "direction": "positive"
+        },
+        {
+            "source": "db_utilization",
+            "target": "response_time",
+            "lag": 2,
+            "strength": -0.06572324472777583,
+            "adjusted_p_value": 4.93886053159277e-14,
+            "correlation": 0.8339531617048652,
+            "direction": "negative"
+        },
+        {
+            "source": "network_latency",
+            "target": "service_failure",
+            "lag": 2,
+            "strength": -0.06436724151268736,
+            "adjusted_p_value": 1.6592795350106535e-13,
+            "correlation": 0.1353063986484851,
+            "direction": "negative"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "response_time",
+            "lag": 1,
+            "strength": 0.047412392775155465,
+            "adjusted_p_value": 1.308376670436697e-07,
+            "correlation": 0.8724225860391739,
+            "direction": "positive"
+        },
+        {
+            "source": "response_time",
+            "target": "cpu_usage",
+            "lag": 2,
+            "strength": 0.045408224851110034,
+            "adjusted_p_value": 4.878559004640332e-07,
+            "correlation": 0.7875096687908358,
+            "direction": "positive"
+        },
+        {
+            "source": "response_time",
+            "target": "db_utilization",
+            "lag": 1,
+            "strength": -0.0437267438919812,
+            "adjusted_p_value": 1.4029715332171211e-06,
+            "correlation": 0.7966899451963504,
+            "direction": "negative"
+        },
+        {
+            "source": "cpu_usage",
+            "target": "response_time",
+            "lag": 2,
+            "strength": 0.04196987898898374,
+            "adjusted_p_value": 4.095504160078063e-06,
+            "correlation": 0.8658138819836224,
+            "direction": "positive"
+        },
+        {
+            "source": "network_latency",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": 0.041677730786926374,
+            "adjusted_p_value": 4.736001639990385e-06,
+            "correlation": 0.2336944406217077,
+            "direction": "positive"
+        },
+        {
+            "source": "db_utilization",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": -0.041593671046446824,
+            "adjusted_p_value": 4.871771887403121e-06,
+            "correlation": 0.8316733459078509,
+            "direction": "negative"
+        },
+        {
+            "source": "db_utilization",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": -0.040440807663662086,
+            "adjusted_p_value": 9.37114339713154e-06,
+            "correlation": 0.8876822520180409,
+            "direction": "negative"
+        },
+        {
+            "source": "cpu_usage",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": -0.040424448191965764,
+            "adjusted_p_value": 9.37114339713154e-06,
+            "correlation": 0.8555907918450735,
+            "direction": "negative"
+        },
+        {
+            "source": "request_rate",
+            "target": "service_failure",
+            "lag": 2,
+            "strength": 0.03881910370500522,
+            "adjusted_p_value": 2.306014597128922e-05,
+            "correlation": 0.7607614070021529,
+            "direction": "positive"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "db_utilization",
+            "lag": 1,
+            "strength": -0.03729924243693119,
+            "adjusted_p_value": 5.2907983603523486e-05,
+            "correlation": 0.7621031679128808,
+            "direction": "negative"
+        },
+        {
+            "source": "db_capacity",
+            "target": "db_utilization",
+            "lag": 2,
+            "strength": -0.03653960950882071,
+            "adjusted_p_value": 7.751536597112255e-05,
+            "correlation": -0.37664782360014676,
+            "direction": "negative"
+        },
+        {
+            "source": "memory_usage",
+            "target": "timeout_rate",
+            "lag": 2,
+            "strength": 0.03624275339925755,
+            "adjusted_p_value": 8.961646908186647e-05,
+            "correlation": 0.9069718544335812,
+            "direction": "positive"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": -0.036036583314854084,
+            "adjusted_p_value": 9.818838295226929e-05,
+            "correlation": 0.7804105612075725,
+            "direction": "negative"
+        },
+        {
+            "source": "response_time",
+            "target": "db_utilization",
+            "lag": 2,
+            "strength": -0.033454061500468354,
+            "adjusted_p_value": 0.00036167851490467493,
+            "correlation": 0.7626044871015115,
+            "direction": "negative"
+        },
+        {
+            "source": "response_time",
+            "target": "cpu_usage",
+            "lag": 1,
+            "strength": 0.02827923903775287,
+            "adjusted_p_value": 0.0038477819006805724,
+            "correlation": 0.8255316277095572,
+            "direction": "positive"
+        },
+        {
+            "source": "response_time",
+            "target": "response_time",
+            "lag": 2,
+            "strength": 0.027010748310390124,
+            "adjusted_p_value": 0.006440643060733879,
+            "correlation": 0.8829460561298696,
+            "direction": "positive"
+        },
+        {
+            "source": "cpu_usage",
+            "target": "service_failure",
+            "lag": 2,
+            "strength": -0.02601952151390205,
+            "adjusted_p_value": 0.009372537110206854,
+            "correlation": 0.7666396321041704,
+            "direction": "negative"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "response_time",
+            "lag": 2,
+            "strength": 0.02584042387441259,
+            "adjusted_p_value": 0.009924810859636608,
+            "correlation": 0.8339434691637964,
+            "direction": "positive"
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": 0.024003620154013583,
+            "adjusted_p_value": 0.019582637010761222,
+            "correlation": -0.04441633346281275,
+            "direction": "positive"
+        },
+        {
+            "source": "service_failure",
+            "target": "timeout_rate",
+            "lag": 1,
+            "strength": -0.023369835685551957,
+            "adjusted_p_value": 0.024300027491798225,
+            "correlation": 0.7622860997504931,
+            "direction": "negative"
+        },
+        {
+            "source": "alert_score",
+            "target": "network_latency",
+            "lag": 2,
+            "strength": -0.023222001916021213,
+            "adjusted_p_value": 0.025086375765640233,
+            "correlation": 0.11886024868352867,
+            "direction": "negative"
+        },
+        {
+            "source": "cpu_capacity",
+            "target": "service_failure",
+            "lag": 2,
+            "strength": -0.021222191205324606,
+            "adjusted_p_value": 0.04952925041327166,
+            "correlation": -0.043479639534513434,
+            "direction": "negative"
+        },
+        {
+            "source": "timeout_rate",
+            "target": "db_utilization",
+            "lag": 2,
+            "strength": -0.021149698121647426,
+            "adjusted_p_value": 0.04998761152083648,
+            "correlation": 0.7273120416845491,
+            "direction": "negative"
+        }
+    ]
+}
