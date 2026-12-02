@@ -357,3 +357,19 @@ adaptation lifecycle, see:
 
 [System Architecture Documentation](docs/architecture/SYSTEM_ARCHITECTURE.md)
 
+
+## 17. AI and Third-Party Technology Disclosure
+
+CausalTwin was developed with OpenAI ChatGPT assistance
+for architecture planning, implementation, debugging,
+testing and documentation.
+
+The deployed application uses statistical machine learning
+and causal inference rather than runtime LLM APIs.
+
+For complete information about AI assistance, model details,
+synthetic datasets, training benchmarks, third-party
+technologies and scientific limitations, refer to:
+
+[AI and Technology Disclosure](docs/AI_DISCLOSURE.md)
+
