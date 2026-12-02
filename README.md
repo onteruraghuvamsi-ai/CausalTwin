@@ -348,3 +348,12 @@ Hackathon research prototype — December 2026. Local Docker and password-protec
 ### Scientific Analytics
 ![Scientific Analytics](docs/screenshots/09-scientific-analytics.png)
 
+
+## 16. Detailed System Architecture
+
+For the complete system architecture, causal AI pipeline,
+intervention optimization workflow and experimental model
+adaptation lifecycle, see:
+
+[System Architecture Documentation](docs/architecture/SYSTEM_ARCHITECTURE.md)
+
