@@ -373,3 +373,148 @@ technologies and scientific limitations, refer to:
 
 [AI and Technology Disclosure](docs/AI_DISCLOSURE.md)
 
+
+---
+
+## AI Track - Technical Specifications and Benchmarks
+
+**Problem Statement:** 01SNH-AI-01
+
+**Project:** CausalTwin - AI That Discovers Why a System Is Failing
+
+### AI Models and Frameworks
+
+| Component | Model / Method |
+|---|---|
+| Failure Prediction | Random Forest Classifier |
+| Causal Discovery | PCMCI |
+| Causal Refinement | Temporal Graph Stability Analysis |
+| System Modelling | Structural Causal Model |
+| Intervention Simulation | Monte Carlo Simulation |
+| Intervention Optimization | Cost-Constrained Candidate Search |
+| Model Adaptation | Logistic Regression |
+
+Model Provider: Locally trained models using open-source Python
+machine learning and causal inference libraries.
+
+No external LLM API is required during runtime.
+
+### Datasets
+
+| Dataset | Records |
+|---|---:|
+| Synthetic Infrastructure Metrics | 20,000 |
+| System Events | 791 |
+| Controlled Intervention Records | 2,000 |
+| Reference Causal Edges | 13 |
+| Model Adaptation Observations | 5,500 |
+
+All datasets are generated through controlled synthetic experiments.
+
+### Training and Execution Time
+
+| Training Stage | Execution Time |
+|---|---:|
+| Random Forest | 6.487 seconds |
+| PCMCI Causal Discovery | 16.524 seconds |
+| Causal Refinement | 13.397 seconds |
+| Structural Causal Model | 4.606 seconds |
+| Model Adaptation | 12.888 seconds |
+| Total Benchmarked Stage Time | 53.902 seconds |
+
+These measurements include data loading, training or discovery,
+evaluation and artifact generation.
+
+### Fine-Tuning and Model Adaptation
+
+LLM fine-tuning: Not applicable.
+
+CausalTwin implements experimental failure mechanism adaptation
+using 5,500 post-drift training observations.
+
+Under controlled synthetic drift conditions, the adapted model
+reduced mean intervention-effect error from 12.49 percentage
+points to 0.60 percentage points, an improvement of 95.23%.
+
+Production activation remains disabled pending further validation.
+
+### Token Usage
+
+| Representative Scenario | Input Tokens | Output Tokens |
+|---|---:|---:|
+| What-if Simulation | 0 | 0 |
+| Optimal Intervention Recommendation | 0 | 0 |
+| Reliability Guard Evaluation | 0 | 0 |
+
+No LLM token consumption or external inference API calls
+are required during application runtime.
+
+### End-to-End HTTP API Latency
+
+Measured locally using Docker and the frontend reverse proxy.
+
+| Operation | Median | P95 |
+|---|---:|---:|
+| Health Check | 14.143 ms | 19.024 ms |
+| What-if Simulation | 1410.826 ms | 1546.607 ms |
+| AI Optimizer | 1538.754 ms | 2198.192 ms |
+| Reliability Guard | 1389.253 ms | 1489.872 ms |
+| Model Simulation | 835.611 ms | 905.806 ms |
+
+Total benchmark requests: 55
+Successful requests: 55
+Integration tests passed: 12/12
+
+These are HTTP API latency measurements, not full browser
+rendering latency or cloud deployment latency.
+
+### Hardware and Memory
+
+| Specification | Details |
+|---|---|
+| Processor | Intel Core i7-1255U |
+| CPU Cores | 10 |
+| Logical Processors | 12 |
+| System RAM | 15.63 GiB |
+| GPU | Integrated Intel Graphics |
+| GPU Acceleration | Not Used |
+| Dedicated VRAM Requirement | Not Applicable |
+| Highest Sampled Training Memory | 236.39 MiB |
+| Docker Idle Memory | 214.22 MiB |
+
+CausalTwin uses CPU-based training and inference.
+
+### Embeddings, Vector Databases and RAG
+
+- Embedding Models: Not Applicable
+- Vector Database: Not Applicable
+- Retrieval-Augmented Generation: Not Applicable
+- LLM Agent Framework: Not Applicable
+- Multimodal Pipeline: Not Applicable
+
+CausalTwin instead implements a custom causal intelligence
+pipeline integrating failure prediction, temporal causal
+discovery, structural modelling, intervention simulation,
+optimization, explainability and model adaptation.
+
+### AI Development Disclosure
+
+ChatGPT was used to assist with software development,
+debugging, documentation and implementation guidance.
+
+The runtime intelligence is implemented using statistical
+machine learning and causal inference algorithms.
+
+### Benchmark Evidence
+
+Detailed reproducible performance measurements are available
+in the benchmarks directory.
+
+See:
+benchmarks/CAUSALTWIN_PERFORMANCE_REPORT.md
+
+### Validation Limitations
+
+All reported model performance and intervention results
+are based on synthetic infrastructure experiments.
+Further real-world validation is required before production use.
