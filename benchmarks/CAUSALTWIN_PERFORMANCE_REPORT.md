@@ -88,3 +88,130 @@ Keep these original local reports with the project:
 - `benchmarks/training_logs/` (review logs for private paths or credentials before publishing)
 
 This consolidated document transcribes the terminal summaries supplied by the developer; raw reports and the full application were not independently rerun when preparing it.
+
+
+---
+
+## SpectoV AI Track - Supplementary Technical Details
+
+### Model and Provider
+
+| AI Component | Model / Algorithm | Provider / Framework |
+|---|---|---|
+| Failure Prediction | Random Forest | Scikit-learn |
+| Causal Discovery | PCMCI | Tigramite |
+| Causal Refinement | Temporal Stability Analysis | Custom Python |
+| Structural Causal Model | Learned Structural Mechanisms | Custom Python / ML |
+| Intervention Simulation | Monte Carlo Simulation | Custom Python / NumPy |
+| Intervention Optimization | Cost-Constrained Candidate Search | Custom Python |
+| Model Adaptation | Logistic Regression | Scikit-learn |
+
+All core models execute locally or on the deployed application
+server without external LLM inference services.
+
+### Fine-Tuning and Adaptive Intelligence
+
+LLM fine-tuning is not applicable to CausalTwin.
+
+Experimental model adaptation uses 5,500 post-drift
+training observations.
+
+Full-rollout synthetic validation:
+
+| Metric | Original V0 | Adapted V1 |
+|---|---:|---:|
+| Mean Intervention-Effect Error | 12.487 pp | 0.596 pp |
+| Mean Risk Prediction Error | 20.407 pp | 0.602 pp |
+| False-Safe Predictions | 12 | 0 |
+
+The adapted model achieved a 95.23% reduction in mean
+intervention-effect error under controlled synthetic drift.
+
+Production activation remains disabled pending additional
+validation and reliability calibration.
+
+### Representative Runtime Token Usage
+
+| Scenario | Input Tokens | Output Tokens |
+|---|---:|---:|
+| What-if Intervention Simulation | 0 | 0 |
+| Optimal Intervention Recommendation | 0 | 0 |
+| Reliability Guard Evaluation | 0 | 0 |
+
+LLM token accounting is not applicable because no external
+LLM inference calls are made during application runtime.
+
+### Docker HTTP API Latency
+
+Measured locally through the Dockerized frontend reverse proxy.
+
+| Operation | Median (ms) | Estimated P95 (ms) |
+|---|---:|---:|
+| Health Check | 14.143 | 19.024 |
+| What-if Simulation | 1410.826 | 1546.607 |
+| AI Optimizer | 1538.754 | 2198.192 |
+| Reliability Guard | 1389.253 | 1489.872 |
+| Model Simulation | 835.611 | 905.806 |
+
+Successful benchmark requests: 55/55.
+Docker integration tests passed: 12/12.
+
+These measurements represent local HTTP API response latency,
+not complete browser rendering or public cloud latency.
+
+### Container Memory
+
+| Container | Observed Idle Memory |
+|---|---:|
+| Backend | 202.10 MiB |
+| Frontend | 12.12 MiB |
+| Combined | 214.22 MiB |
+
+These are sampled idle memory measurements, not peak memory
+or minimum system requirements.
+
+### Embedding, RAG, Agent and Multimodal Details
+
+- Embedding models: Not applicable.
+- Vector databases: Not applicable.
+- RAG pipeline: Not applicable.
+- LLM agent framework: Not applicable.
+- Multimodal pipeline: Not applicable.
+- External LLM inference API: Not required.
+
+CausalTwin instead uses a custom causal intelligence pipeline:
+
+Infrastructure Telemetry
+-> Failure Prediction
+-> Temporal Causal Discovery
+-> Structural Causal Modelling
+-> Monte Carlo Intervention Simulation
+-> Cost-Constrained Optimization
+-> Explainable Recommendations
+
+Adaptive capabilities include historical replay, graph updates,
+experimental mechanism drift detection, model version management
+and rollback.
+
+### Additional Benchmark Evidence
+
+- benchmarks/docker_latency_benchmark.json
+- benchmarks/hardware_profile.json
+- benchmarks/training_benchmark_verified.json
+- benchmarks/api_latency_benchmark.json
+
+### Scientific Limitations and AI Disclosure
+
+All reported intervention and adaptation results are based
+on controlled synthetic infrastructure experiments.
+
+Only 35 of 96 operational intervention evaluations in the
+full-rollout adaptation experiment were within the assessed
+training-range support.
+
+Further real-world validation is required before production use.
+
+ChatGPT assisted with development, debugging, documentation
+and implementation guidance. The runtime AI uses statistical
+machine learning and causal inference rather than an LLM.
+
